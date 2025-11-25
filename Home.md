@@ -45,3 +45,22 @@ Wer sich mit Smarthome beschäftigt und verschiedene Automatisierungen anstrebt 
 Er misst Temperatur, Luftdruck und Luftfeuchtigkeit und errechnet daraus weitere Werte. Die Software dient in erster Linie dem Monitoring und der Administration. Deshalb ist es kein typisches "Wetter-Dashboard". Aber ich habe schon Wert darauf gelegt, dass man es gerne anschaut. Dazu ist es 100% responsiv und gut für das Smartphone-Display geeignet.
 
 # Hardware-Bausteine:
+
+Folgende Hardware wird benötigt:
+
+## BME280
+
+Der BME280 misst Temperatur, Luftdruck und Luftfeuchtigkeit. Es gibt ihn für 3,3V und 5V. Da der ESP mit 3,3V arbeitet sollte der BME dieselbe Spannung nutzen. Es gibt auch einen BMP280 - ACHTUNG: Verwechslungsgefahr – dieser misst nur Temperatur und Luftdruck. Keine Luftfeuchtigkeit!
+
+<img width="447" height="452" alt="Bildschirmfoto 2025-11-26 um 00 35 27" src="https://github.com/user-attachments/assets/ddaf8f76-96b9-4f76-a024-59761e7bd4c5" />
+
+## ESP-02S
+
+Dieser ESP wurde ursprünglich für TUYA entwickelt und steckt noch in vielen älteren Tuya-Geräten (vor allem smarte Steckdosen und Lampen). Nachdem Tuya inzwischn Beken-Mikrocontroller einsetzt sind diese frei im Handel erhältlich. Sie haben einen Flash-Speicher von 1MB, wodurch man ihnen einen ordentliche Portion Code mitgeben kann!
+
+Natürlich haben sie bauartbedingt nicht sehr viele GPIOs - aber mit fünf digitalen und einem analogen Port sind sie prädestiniert für Sensoren.
+
+<img width="225" height="252" alt="Bildschirmfoto 2025-11-26 um 00 33 05" src="https://github.com/user-attachments/assets/b8f239b2-a005-4a03-a8bf-5555ecb0256a" />
+<img width="499" height="277" alt="ESP-02S" src="https://github.com/user-attachments/assets/b251b4ac-b912-4d51-8297-4e6cc70cc178" />
+
+
