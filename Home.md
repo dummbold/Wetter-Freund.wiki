@@ -1,1 +1,41 @@
-Welcome to the Wetter•Freund wiki!
+🇪🇺 Welcome to the **Wetter•Freund** Wiki.
+
+***
+# Babylon
+
+## 🇬🇧 English
+
+This documentation was originally written in simplified German using precise terminology and a neutral, structured style.
+If you like to read this Wiki in English or any other language, please consider using your browser’s translation feature.
+
+Translations **from German** produces far better results than automatic translations **from English into German** or other european languages due to the specifications of the languages.
+
+If you encounter issues with the translation or have suggestions for improvement, please share your experience in the discussions board. Your feedback is appreciated!
+
+## 🇫🇷 Français
+
+Cette documentation a été rédigée à l'origine en allemand simplifié, avec une terminologie précise et un style structuré et neutre.
+
+Si vous lisez ce texte en français (ou dans une autre langue), nous vous recommandons d’utiliser la fonction de traduction automatique de votre navigateur. Les traductions **depuis l’allemand vers le français** donnent généralement de meilleurs résultats que les traductions **depuis l’anglais**.
+
+Si vous rencontrez des problèmes ou avez des suggestions, n’hésitez pas à partager votre expérience sur le forum de discussion. Merci pour votre retour!
+
+## 🇪🇸 Español
+
+Esta documentación fue escrita originalmente en alemán simplificado, utilizando una terminología precisa y un estilo estructurado y neutro.
+
+Si estás leyendo esto en español (u otro idioma), te recomendamos usar la función de traducción automática de tu navegador. Las traducciones **del alemán al español** suelen ofrecer mejores resultados que las traducciones **desde el inglés**.
+
+Si encuentras problemas o tienes sugerencias, por favor comparte tu experiencia en el foro de discusión. ¡Agradecemos tus comentarios!
+
+## 🇮🇹 Italiano
+
+Questa documentazione è stata scritta originariamente in tedesco semplificato, utilizzando una terminologia precisa e uno stile neutro e strutturato.
+
+Se stai leggendo questo testo in italiano (o in un'altra lingua), ti consigliamo di usare la funzione di traduzione automatica del tuo browser. Le traduzioni **dal tedesco all’italiano** tendono a produrre risultati migliori rispetto alle traduzioni **dall’inglese**.
+
+Se riscontri problemi o hai suggerimenti, ti invitiamo a condividere la tua esperienza nel forum di discussione. Il tuo feedback è molto apprezzato!
+
+***
+
+# Was ist der **Steckdosen•Freund**?
