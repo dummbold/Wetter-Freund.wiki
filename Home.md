@@ -38,4 +38,10 @@ Se riscontri problemi o hai suggerimenti, ti invitiamo a condividere la tua espe
 
 ***
 
-# Was ist der **Steckdosen•Freund**?
+# Was ist der **Wetter•Freund**?
+
+Wer sich mit Smarthome beschäftigt und verschiedene Automatisierungen anstrebt benötigt irgendwann eine eigene Umweltsensorik. Hier ist mein erstes Projekt: ein Wettersensor.
+
+Er misst Temperatur, Luftdruck und Luftfeuchtigkeit und errechnet daraus weitere Werte. Die Software dient in erster Linie dem Monitoring und der Administration. Deshalb ist es kein typisches "Wetter-Dashboard". Aber ich habe schon Wert darauf gelegt, dass man es gerne anschaut. Dazu ist es 100% responsiv und gut für das Smartphone-Display geeignet.
+
+# Hardware-Bausteine:
