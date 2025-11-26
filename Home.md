@@ -69,4 +69,15 @@ Sie sind für die senkrechte Montage auf einem Board gedacht. Meine Versuche ein
 
 ![Mittel (IMG_6262)](https://github.com/user-attachments/assets/0d0e0fb3-3389-405e-9593-a91cc261354e)
 
-Die Boards werden auf [ebay](https://www.ebay.de/itm/166160863000) verkauft. Wer den ESP-02S einsetzt sollte die unbedingt haben.
+Diese kleinen Breakout Boards werden für wenig Geld auf [ebay](https://www.ebay.de/itm/166160863000) verkauft. Wer den ESP-02S einsetzt sollte die unbedingt haben.
+
+## Buck-Konverter
+
+Die Stromzuführung sollte immer 5V betragen. Dadurch relativieren sich Spannungsverluste bei längeren Kabeln. Der Buck-Konverter direkt vor dem ESP sorgt dann für eine gleichmäßige Spannungsversorgung.
+
+<img width="251" height="212" alt="Bildschirmfoto 2025-11-26 um 00 36 56" src="https://github.com/user-attachments/assets/b17a1d73-f6b8-435b-91ba-35ace171265e" />
+<img width="251" height="212" alt="Bildschirmfoto 2025-11-26 um 00 37 06" src="https://github.com/user-attachments/assets/0113e40e-efd8-4e76-80a1-06f2c5232ce9" />
+
+Ich nutze meistens diese kleinen Konverter, die man mit einer Lötbrücke auf die Ausgangsspannung einstellen ODER mit dem Potentiometer regulieren kann. Achtung undokumentiert: nach dem Setzen der Lötbrücke muss man die Verbindung an ADJ trennen (Cuttermesser oder Schraubendreher)! **Ohne Lötbrücke** und **mit ADJ** lässt sich die Ausgangsspannung über das Potentiometer einstellen!
+
+  
