@@ -1,4 +1,68 @@
-# Zusammenbau:
+# Hardware-Bausteine:
+
+Folgende Hardware wird benötigt:
+
+## BME280:
+
+Der BME280 misst Temperatur, Luftdruck und Luftfeuchtigkeit. Es gibt ihn für 3,3V und 5V. Da der ESP mit 3,3V arbeitet sollte der BME dieselbe Spannung nutzen. Es gibt auch einen BM**P**280 - ACHTUNG: Verwechslungsgefahr – dieser misst nur Temperatur und Luftdruck. Keine Luftfeuchtigkeit!
+
+<img width="447" height="452" alt="Bildschirmfoto 2025-11-26 um 00 35 27" src="https://github.com/user-attachments/assets/ddaf8f76-96b9-4f76-a024-59761e7bd4c5" />
+
+## ESP-02S:
+
+Dieser ESP wurde ursprünglich für TUYA entwickelt und steckt noch in vielen älteren Tuya-Geräten (vor allem smarte Steckdosen und Lampen). Nachdem Tuya inzwischn Beken-Mikrocontroller einsetzt sind diese frei im Handel erhältlich. Sie haben einen Flash-Speicher von 1MB, wodurch man ihnen einen ordentliche Portion Code mitgeben kann!
+
+Natürlich haben sie bauartbedingt nicht sehr viele GPIOs - aber mit fünf digitalen und einem analogen Port sind sie ideal für Sensoren.
+
+<img width="225" height="252" alt="Bildschirmfoto 2025-11-26 um 00 33 05" src="https://github.com/user-attachments/assets/b8f239b2-a005-4a03-a8bf-5555ecb0256a" />
+<img width="499" height="277" alt="ESP-02S" src="https://github.com/user-attachments/assets/b251b4ac-b912-4d51-8297-4e6cc70cc178" />
+
+Leider haben diese Mikrocontroller einen Nachteil:
+
+Sie sind für die senkrechte Montage auf einem Board gedacht. Meine Versuche einen entsprechenden Schlitz in eine Lochrasterplatine zu fräsen und ihn dort zu verdrahten waren nicht wirklich erfolgreich. Aber dann habe ich das hier gefunden:
+
+![Mittel (IMG_6262)](https://github.com/user-attachments/assets/0d0e0fb3-3389-405e-9593-a91cc261354e)
+
+Diese kleinen Breakout Boards werden für wenig Geld auf [ebay](https://www.ebay.de/itm/166160863000) verkauft. Wer den ESP-02S einsetzt sollte die unbedingt haben.
+
+## Buck-Konverter:
+
+Die Stromzuführung sollte immer 5V betragen. Dadurch fallen Spannungsverluste bei längeren Kabeln nicht so sehr ins Gewicht. Der Buck-Konverter direkt vor dem ESP sorgt dann für eine gleichmäßige Spannungsversorgung mit 3,3V. Die 5V Eingangsspannung sorgen zudem dafür dass er nicht zu heiß wird.
+
+<img width="251" height="212" alt="Bildschirmfoto 2025-11-26 um 00 36 56" src="https://github.com/user-attachments/assets/b17a1d73-f6b8-435b-91ba-35ace171265e" />
+<img width="251" height="212" alt="Bildschirmfoto 2025-11-26 um 00 37 06" src="https://github.com/user-attachments/assets/0113e40e-efd8-4e76-80a1-06f2c5232ce9" />
+
+Ich nutze meistens diese kleinen Konverter, die man mit einer Lötbrücke auf die Ausgangsspannung einstellen ODER mit dem Potentiometer regulieren kann. Achtung undokumentiert: nach dem Setzen der Lötbrücke muss man die Leiterbahn-Verbindung an ADJ trennen (Cuttermesser oder Schraubendreher)! **Ohne Lötbrücke** und **mit ADJ** lässt sich die Ausgangsspannung über das Potentiometer einstellen!
+
+## Netzteil:
+
+Da gibt es keine Alternative: nehmt ein altes Netzteil/Ladekabel mit festem Kabel (nicht USB!) von einem alten Handy! Diese Netzteile sind nicht nur sehr gut stabilisiert, sondern sie pegeln sich selbständig auf den Verbraucher ein - sie sind ja eigentlich zum Laden der Akkus gedacht.
+
+![Mittel (IMG_6263)](https://github.com/user-attachments/assets/43fbfbbd-e6fe-47e3-b424-89b20d85ae89)
+
+Wenn ihr kein solches Netzteil habt: Fragt im Bekanntenkreis - oder macht einen Aushang beim Supermarkt. Ich habe von einem netten Menschen eine ganze Kiste solcher Netzteile bekommen, die er sonst weggeworfen hätte.
+
+USB ist übrigens keine Option (ausser ihr nehmt einen anderen ESP auf einem Development-Board mit USB). Denn USB benötigt neben + und GND noch zwei Kabel zur Datenübertragung zwischen Netzteil und Verbraucher. Ohne Daten kein Strom.
+
+## ... und ausserdem:
+
+Man benötigt noch Lochrasterplatinen (6x28), Kabelklemmen, optional eine LED für die Illumination, optional Schraubklemmen (Terminal Block) und ebenfalls optional JST-Stecker und Buchsen im Rastermaß der Platine (2,54mm). Dazu braucht man aber eine Crimpzange! Steckerleisten können nicht schaden falls man mal eine Komponente austauschen muss.
+
+Und Kabel natürlich. Seit ich bei AliExpress diese Kabel (28AWG) gefunden habe:
+
+<img width="378" height="328" alt="Bildschirmfoto 2025-11-26 um 00 38 09" src="https://github.com/user-attachments/assets/b3c3de4b-8e97-40b7-a8c6-ac5c51454712" />
+
+... kommt mit nichts anderes mehr unter den Lötkolben. Vorteil: sie sind mit Silikon ummantelt. Das kann man mit den Fingernägeln abisolieren und es ist sehr hitzefest. Sprich: selbst bei mehrmaligem An- und Ablöten schmilzt die Ummantelung nicht. Absolut empfehlenswert.
+
+## Gehäuse:
+
+Das Sensorgehäuse ist das teuerste Bauteil. Ich habe eine Ersatzgehäuse für einen TFA-Dostmann Wettersensor genommen - das war der billigste (ca. 12€)
+
+<img width="487" height="763" alt="Bildschirmfoto 2025-11-26 um 00 40 56" src="https://github.com/user-attachments/assets/34cf8915-a757-4c94-9ede-cce506911928" />
+
+Das Oberteil ist über ein Bajonett mit dem Boden verbunden. Innen ist eine kleine senkrechte Halterung für den Dostmann-Sensor. Dort habe ich die Platinen angebracht. 
+
+# Zusammenbau
 
 ## Schaltplan:
 
