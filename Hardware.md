@@ -40,7 +40,7 @@ Da gibt es keine Alternative: nehmt ein altes Netzteil/Ladekabel mit festem Kabe
 
 ![Mittel (IMG_6263)](https://github.com/user-attachments/assets/43fbfbbd-e6fe-47e3-b424-89b20d85ae89)
 
-Wenn ihr kein solches Netzteil habt: Fragt im Bekanntenkreis - oder macht einen Aushang beim Supermarkt. Ich habe von einem netten Menschen eine ganze Kiste solcher Netzteile bekommen, die er sonst weggeworfen hätte.
+Wenn ihr kein solches Netzteil habt: Fragt im Bekanntenkreis - oder macht einen Aushang beim Supermarkt. Ich habe auf diesem Weg von einem netten Menschen eine ganze Kiste dieser Netzteile bekommen, die er sonst weggeworfen hätte.
 
 USB ist übrigens keine Option (ausser ihr nehmt einen anderen ESP auf einem Development-Board mit USB). Denn USB benötigt neben + und GND noch zwei Kabel zur Datenübertragung zwischen Netzteil und Verbraucher. Ohne Daten kein Strom.
 
