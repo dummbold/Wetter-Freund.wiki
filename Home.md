@@ -51,16 +51,20 @@ Der Wetter•Freund bietet eine Unzahl von Funktionen zur Einbindung ins Smartho
 - Vorschau der Messdaten in einer übersichtlichen Tabelle - Refresh alle 5 Sekunden
 - Berechnete Daten (Barometer, Taupunkt, Wetterwarnungen)
 - Standort (manuelle Eingabe)
-- MQTT mit Auswahl der zu sendenden Parameter und -r-flag (ermöglicht Speicherung auf dem Broker)
+- WLAN-Einstellungen für WLAN-Wechsel
+- MQTT (1x pro Minute) mit Auswahl der zu sendenden Parameter und -r-flag (ermöglicht Speicherung auf dem Broker)
 - Verschiedene Techniken für Logs (Weblog auf dem ESP, Syslog für externe Programme wie Graylog und MQTT-Distribution)
-- Direktansicht des Weblogs als Tabelle mit 5s Refresh
-- Telemetriedaten des ESP (z.B. Speicherplatz, RSSI etc.)
+- Direktansicht des Weblogs mit 5s Refresh
+- Speicherung aller relevanter Einstellungen im EEPROM (bleiben beim Neustart erhalten)
+- Systemdaten des ESP (z.B. Speicherplatz, RSSI etc.)
 - OTA - Update über WLAN! Direkt von Arduino oder über das Einspielen eine .bin-Datei.
 - JSON (Link zur Ansicht der /json-Seite ist natürlich eingebaut)
-- RESET des ESP mit Rückfall auf den Access Point
+- RESET des ESP mit EEPROM-Löschung und Rückfall auf den Access Point
 - RESET-Knopf am Sensor selbst - wenn gar nichts mehr geht mit gedrücktem Knopf starten und der AP öffnet sich
 - Professionelles Gehäuse - regen- und windsicher, aber es behindert die Messung nicht
 - optional: Illumination mit einer LED zur Vermeidung von Kollisionen mit Fluggeräten aller Art 😉
+
+Wer eine Wetterstation im Markt findet die alles das kann ... der darf sie behalten!
 
 # Über die Nutzung von KI
 
