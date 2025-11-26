@@ -40,11 +40,11 @@ Se riscontri problemi o hai suggerimenti, ti invitiamo a condividere la tua espe
 
 # Was ist der **Wetter•Freund**?
 
-Wer sich mit Smarthome beschäftigt und verschiedene Automatisierungen anstrebt benötigt irgendwann eine eigene Umweltsensorik. Hier ist mein erstes Projekt: ein Wettersensor.
+Wer sich mit Smarthome beschäftigt und verschiedene Automatisierungen anstrebt benötigt irgendwann eine eigene Umweltsensorik. Hier ist mein erstes Projekt in diesem Bereich: ein Wettersensor.
 
 Er misst Temperatur, Luftdruck und Luftfeuchtigkeit und errechnet daraus weitere Werte. Die Software dient in erster Linie dem Monitoring und der Administration. Deshalb ist es kein typisches "Wetter-Dashboard". Aber ich habe schon Wert darauf gelegt, dass man es gerne anschaut. Dazu ist es 100% responsiv und gut für das Smartphone-Display geeignet.
 
-# Funktionen
+# Funktionen:
 
 Der Wetter•Freund bietet eine Unzahl von Funktionen zur Einbindung ins Smarthome, die man bei kommerziellen Produkten vergeblich sucht:
 
@@ -66,7 +66,11 @@ Der Wetter•Freund bietet eine Unzahl von Funktionen zur Einbindung ins Smartho
 
 Wer eine Wetterstation im Markt findet die alles das kann ... der darf sie behalten!
 
-# Über die Nutzung von KI
+# Wie geht es weiter:
+
+Ein Lichtsensor für Helligkeit und UV ist bereits in Arbeit. Regen- und Windsensoren wären wichtig, aber das ist nicht einfach – ich verfolge gerade innovativen Lösungen.
+
+# Über die Nutzung von KI:
 
 Aus meinem Studium und meiner Berufstätigkeit beherrsche ich mehrere Computersprachen inklusive HTML. Das sind aber alles alte Sprachen der 3. Generation. Selbst gecodet habe ich seit gefühlt 200 Jahren nicht mehr.
 
