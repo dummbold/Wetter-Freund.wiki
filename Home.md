@@ -44,7 +44,7 @@ Wer sich mit Smarthome beschäftigt und verschiedene Automatisierungen anstrebt 
 
 Er misst Temperatur, Luftdruck und Luftfeuchtigkeit und errechnet daraus weitere Werte. Die Software dient in erster Linie dem Monitoring und der Administration. Deshalb ist es kein typisches "Wetter-Dashboard". Aber ich habe schon Wert darauf gelegt, dass man es gerne anschaut. Dazu ist es 100% responsiv und gut für das Smartphone-Display geeignet.
 
-# Warum ich die KI genutzt habe?
+# Über die Nutzung von KI
 
 Aus meinem Studium und meiner Berufstätigkeit beherrsche ich mehrere Computersprachen inklusive HTML. Das sind aber alles alte Sprachen der 3. Generation. Selbst gecodet habe ich seit gefühlt 200 Jahren nicht mehr.
 
@@ -62,7 +62,7 @@ Das Ergebnis ist vielleicht nicht immer "clean code", es ist vielleicht nicht im
 ***
 
 # Quick Links
-- [[1. Kapitel: Einleitung]] - Über den Wettersensor
+- [[1. Kapitel: Home]] - Über den Wettersensor
 - [[2. Kapitel: Hardware]] — Aufbau, Zusammenspiel der Komponenten
 - [[3. Kapitel: Software]] — Programmierung
 - [[4. Kapitel: System]] — Integration in das Smarthome
