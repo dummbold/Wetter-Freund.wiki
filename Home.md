@@ -44,3 +44,25 @@ Wer sich mit Smarthome beschäftigt und verschiedene Automatisierungen anstrebt 
 
 Er misst Temperatur, Luftdruck und Luftfeuchtigkeit und errechnet daraus weitere Werte. Die Software dient in erster Linie dem Monitoring und der Administration. Deshalb ist es kein typisches "Wetter-Dashboard". Aber ich habe schon Wert darauf gelegt, dass man es gerne anschaut. Dazu ist es 100% responsiv und gut für das Smartphone-Display geeignet.
 
+# Warum ich die KI genutzt habe?
+
+Aus meinem Studium und meiner Berufstätigkeit beherrsche ich mehrere Computersprachen inklusive HTML. Das sind aber alles alte Sprachen der 3. Generation. Selbst gecodet habe ich seit gefühlt 200 Jahren nicht mehr.
+
+Bei diesem Projekt habe ich die [🇩🇪**DeutschlandGPT**](https://www.deutschlandgpt.de) intensiv genutzt: nicht nur für Planung des gesamten Projektes, sondern auch um für mich zu coden (ich unterscheide zwischen dem Programmieren - _also dem Entwickeln eines Programmes_ - und dem Coden - _also dem Übersetzen des Programmes in eine entsprechende Computersprache_). 
+
+Ich habe in diesem Projekt keine einzige Codezeile selbst geschrieben. Das ist eine ganz andere herangehensweise und geht viel schneller - vor allem wenn man kein ausgewiesener Experte auf einem speziellen Fachgebiet ist. Aber es braucht andere Fähigkeiten: 
+
+- man muss vorher ganz intensiv und strukturiert _programmieren_
+- man muss in der Lage sein den Code zu lesen und zumindest passiv zu verstehen. 
+
+Das Ergebnis ist vielleicht nicht immer "clean code", es ist vielleicht nicht immer die beste oder einfachste Art der Codierung, es könnte mit der Zeit "Spaghetti-Code" werden - aber es funktioniert! Und das war mein Ziel.
+
+**Allerdings rate ich jedem der keine aktive Programmiererfahrung ab, dieses Werkzeug zum Programmieren zu nutzen. Die KI ist für den Coder genauso ein Werkzeug wie ein Schweißgerät für den Metallbauer. Man muss das Handwerk beherrschen, um das Werkzeug sinnvoll einsetzen zu können!**
+
+***
+
+# Quick Links
+- [[1. Kapitel: Einleitung]] - Über den Wettersensor
+- [[2. Kapitel: Hardware]] — Aufbau, Zusammenspiel der Komponenten
+- [[3. Kapitel: Software]] — Programmierung
+- [[4. Kapitel: System]] — Integration in das Smarthome
