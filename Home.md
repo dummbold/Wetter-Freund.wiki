@@ -57,7 +57,7 @@ Der Wetter•Freund bietet eine Unzahl von Funktionen zur Einbindung ins Smartho
 - Direktansicht des Weblogs mit 5s Refresh
 - Speicherung aller relevanter Einstellungen im EEPROM (bleiben beim Neustart erhalten)
 - Systemdaten des ESP (z.B. Speicherplatz, RSSI etc.)
-- OTA - Update über WLAN! Direkt von Arduino oder über das Einspielen eine .bin-Datei.
+- OTA - Update über WLAN! Direkt von Arduino oder über das Einspielen einer .bin-Datei.
 - JSON (Link zur Ansicht der /json-Seite ist natürlich eingebaut)
 - RESET des ESP mit EEPROM-Löschung und Rückfall auf den Access Point
 - RESET-Knopf am Sensor selbst - wenn gar nichts mehr geht mit gedrücktem Knopf starten und der AP öffnet sich
