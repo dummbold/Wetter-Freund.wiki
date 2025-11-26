@@ -89,3 +89,15 @@ Da gibt es keine Alternative: nehmt ein altes Netzteil/Ladekabel mit festem Kabe
 Wenn ihr kein solches Netzteil habt: Fragt im Bekanntenkreis - oder macht einen Aushang beim Supermarkt. Ich habe von einem netten Menschen eine ganze Kiste solcher Netzteile bekommen, die er sonst weggeworfen hätte.
 
 USB ist übrigens keine Option (ausser ihr nehmt einen anderen ESP auf einem Development-Board mit USB). Denn USB benötigt neben + und GND noch zwei Kabel zur Datenübertragung zwischen Netzteil und Verbraucher. Ohne Daten kein Strom.
+
+## ... und ausserdem:
+
+Man benötigt noch Lochrasterplatinen (6x28), Kabelklemmen, optional eine LED für die Illumination, optional Schraubklemmen (Terminal Block) und ebenfalls optional JST-Stecker und Buchsen im Rastermaß der Platine (2,54mm). Dazu braucht man aber eine Crimpzange! Steckerleisten können nicht schaden falls man mal eine Komponente austauschen muss.
+
+Und Kabel natürlich. Seit ich bei AliExpress diese Kabel (28AWG) gefunden habe:
+
+<img width="378" height="328" alt="Bildschirmfoto 2025-11-26 um 00 38 09" src="https://github.com/user-attachments/assets/b3c3de4b-8e97-40b7-a8c6-ac5c51454712" />
+
+... kommt mit nichts anderes mehr unter den Lötkolben. Vorteil: sie sind mit Silikon ummantelt. Das kann man mit den Fingernägeln abisolieren und es ist sehr hitzefest. Sprich: selbst bei mehrmaligem An- und Ablöten schmilzt die Ummantelung nicht. Absolut empfehlenswert.
+
+
