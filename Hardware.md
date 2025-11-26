@@ -27,7 +27,7 @@ Diese kleinen Breakout Boards für den ESP und verschiedene baugleiche Chips wer
 
 ## Buck-Konverter:
 
-Die Stromzuführung sollte immer 5V betragen. Dadurch fallen Spannungsverluste bei längeren Kabeln nicht so sehr ins Gewicht. Der Buck-Konverter direkt vor dem ESP sorgt dann für eine gleichmäßige Spannungsversorgung mit 3,3V. Die 5V Eingangsspannung sorgen zudem dafür dass er nicht zu heiß wird.
+Die Stromzuführung sollte immer 5V (+/-) betragen. Dadurch haben Spannungsverluste bei längeren Kabeln keine relevante Auswirkung. Der Buck-Konverter direkt vor dem ESP sorgt dann für eine gleichmäßige Spannungsversorgung mit 3,3V. Die geringe Eingangsspannung sorgt zudem dafür dass er nicht zu heiß wird - was gerade bei einem Temperatursensor in der Nähe durchaus kritisch sein kann.
 
 <img width="251" height="212" alt="Bildschirmfoto 2025-11-26 um 00 36 56" src="https://github.com/user-attachments/assets/b17a1d73-f6b8-435b-91ba-35ace171265e" />
 <img width="251" height="212" alt="Bildschirmfoto 2025-11-26 um 00 37 06" src="https://github.com/user-attachments/assets/0113e40e-efd8-4e76-80a1-06f2c5232ce9" />
