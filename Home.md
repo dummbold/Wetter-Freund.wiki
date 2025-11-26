@@ -100,4 +100,8 @@ Und Kabel natürlich. Seit ich bei AliExpress diese Kabel (28AWG) gefunden habe:
 
 ... kommt mit nichts anderes mehr unter den Lötkolben. Vorteil: sie sind mit Silikon ummantelt. Das kann man mit den Fingernägeln abisolieren und es ist sehr hitzefest. Sprich: selbst bei mehrmaligem An- und Ablöten schmilzt die Ummantelung nicht. Absolut empfehlenswert.
 
+# Zusammenbau:
+
+
+
 
