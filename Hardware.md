@@ -36,7 +36,7 @@ Ich nutze meistens diese kleinen Konverter, die man mit einer Lötbrücke auf di
 
 ## Netzteil:
 
-Da gibt es keine Alternative: nehmt ein altes Netzteil/Ladekabel mit festem Kabel (nicht USB!) von einem alten Handy! Diese Netzteile sind nicht nur sehr gut stabilisiert, sondern sie pegeln sich selbständig auf den Verbraucher ein - sie sind ja eigentlich zum Laden der Akkus gedacht mit einer Ladespannung von 5V-7V.
+Da gibt es keine Alternative: nehmt ein Netzteil/Ladekabel mit festem Kabel (nicht USB!) von einem **alten Handy**! Diese Netzteile sind nicht nur sehr gut stabilisiert, sondern sie pegeln sich selbständig auf den Verbraucher ein - sie sind ja eigentlich zum Laden der Akkus gedacht mit einer Ladespannung von 5V-7V.
 
 ![Mittel (IMG_6263)](https://github.com/user-attachments/assets/43fbfbbd-e6fe-47e3-b424-89b20d85ae89)
 
