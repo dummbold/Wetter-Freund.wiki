@@ -48,13 +48,13 @@ Er misst Temperatur, Luftdruck und Luftfeuchtigkeit und errechnet daraus weitere
 
 Folgende Hardware wird benötigt:
 
-## BME280
+## BME280:
 
 Der BME280 misst Temperatur, Luftdruck und Luftfeuchtigkeit. Es gibt ihn für 3,3V und 5V. Da der ESP mit 3,3V arbeitet sollte der BME dieselbe Spannung nutzen. Es gibt auch einen BM**P**280 - ACHTUNG: Verwechslungsgefahr – dieser misst nur Temperatur und Luftdruck. Keine Luftfeuchtigkeit!
 
 <img width="447" height="452" alt="Bildschirmfoto 2025-11-26 um 00 35 27" src="https://github.com/user-attachments/assets/ddaf8f76-96b9-4f76-a024-59761e7bd4c5" />
 
-## ESP-02S
+## ESP-02S:
 
 Dieser ESP wurde ursprünglich für TUYA entwickelt und steckt noch in vielen älteren Tuya-Geräten (vor allem smarte Steckdosen und Lampen). Nachdem Tuya inzwischn Beken-Mikrocontroller einsetzt sind diese frei im Handel erhältlich. Sie haben einen Flash-Speicher von 1MB, wodurch man ihnen einen ordentliche Portion Code mitgeben kann!
 
@@ -71,13 +71,21 @@ Sie sind für die senkrechte Montage auf einem Board gedacht. Meine Versuche ein
 
 Diese kleinen Breakout Boards werden für wenig Geld auf [ebay](https://www.ebay.de/itm/166160863000) verkauft. Wer den ESP-02S einsetzt sollte die unbedingt haben.
 
-## Buck-Konverter
+## Buck-Konverter:
 
 Die Stromzuführung sollte immer 5V betragen. Dadurch relativieren sich Spannungsverluste bei längeren Kabeln. Der Buck-Konverter direkt vor dem ESP sorgt dann für eine gleichmäßige Spannungsversorgung.
 
 <img width="251" height="212" alt="Bildschirmfoto 2025-11-26 um 00 36 56" src="https://github.com/user-attachments/assets/b17a1d73-f6b8-435b-91ba-35ace171265e" />
 <img width="251" height="212" alt="Bildschirmfoto 2025-11-26 um 00 37 06" src="https://github.com/user-attachments/assets/0113e40e-efd8-4e76-80a1-06f2c5232ce9" />
 
-Ich nutze meistens diese kleinen Konverter, die man mit einer Lötbrücke auf die Ausgangsspannung einstellen ODER mit dem Potentiometer regulieren kann. Achtung undokumentiert: nach dem Setzen der Lötbrücke muss man die Verbindung an ADJ trennen (Cuttermesser oder Schraubendreher)! **Ohne Lötbrücke** und **mit ADJ** lässt sich die Ausgangsspannung über das Potentiometer einstellen!
+Ich nutze meistens diese kleinen Konverter, die man mit einer Lötbrücke auf die Ausgangsspannung einstellen ODER mit dem Potentiometer regulieren kann. Achtung undokumentiert: nach dem Setzen der Lötbrücke muss man die Leiterbahn-Verbindung an ADJ trennen (Cuttermesser oder Schraubendreher)! **Ohne Lötbrücke** und **mit ADJ** lässt sich die Ausgangsspannung über das Potentiometer einstellen!
 
-  
+## Netzteil:
+
+Da gibt es keine Alternative: nehmt ein altes Netzteil/Ladekabel mit festem Kabel (nicht USB!) von einem alten Handy! Diese Netzteile sind nicht nur sehr gut stabilisiert, sondern sie pegeln sich selbständig auf den Verbraucher ein - sie sind ja eigentlich zum Laden der Akkus gedacht.
+
+![Mittel (IMG_6263)](https://github.com/user-attachments/assets/43fbfbbd-e6fe-47e3-b424-89b20d85ae89)
+
+Wenn ihr kein solches Netzteil habt: Fragt im Bekanntenkreis - oder macht einen Aushang beim Supermarkt. Ich habe von einem netten Menschen eine ganze Kiste solcher Netzteile bekommen, die er sonst weggeworfen hätte.
+
+USB ist übrigens keine Option (ausser ihr nehmt einen anderen ESP auf einem Development-Board mit USB). Denn USB benötigt neben + und GND noch zwei Kabel zur Datenübertragung zwischen Netzteil und Verbraucher. Ohne Daten kein Strom.
