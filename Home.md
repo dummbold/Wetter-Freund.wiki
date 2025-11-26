@@ -58,9 +58,15 @@ Der BME280 misst Temperatur, Luftdruck und Luftfeuchtigkeit. Es gibt ihn für 3,
 
 Dieser ESP wurde ursprünglich für TUYA entwickelt und steckt noch in vielen älteren Tuya-Geräten (vor allem smarte Steckdosen und Lampen). Nachdem Tuya inzwischn Beken-Mikrocontroller einsetzt sind diese frei im Handel erhältlich. Sie haben einen Flash-Speicher von 1MB, wodurch man ihnen einen ordentliche Portion Code mitgeben kann!
 
-Natürlich haben sie bauartbedingt nicht sehr viele GPIOs - aber mit fünf digitalen und einem analogen Port sind sie prädestiniert für Sensoren.
+Natürlich haben sie bauartbedingt nicht sehr viele GPIOs - aber mit fünf digitalen und einem analogen Port sind sie ideal für Sensoren.
 
 <img width="225" height="252" alt="Bildschirmfoto 2025-11-26 um 00 33 05" src="https://github.com/user-attachments/assets/b8f239b2-a005-4a03-a8bf-5555ecb0256a" />
 <img width="499" height="277" alt="ESP-02S" src="https://github.com/user-attachments/assets/b251b4ac-b912-4d51-8297-4e6cc70cc178" />
 
+Leider haben diese Mikrocontroller einen Nachteil:
 
+Sie sind für die senkrechte Montage auf einem Board gedacht. Meine Versuche einen entsprechenden Schlitz in eine Lochrasterplatine zu fräsen und ihn dort zu verdrahten waren nicht wirklich erfolgreich. Aber dann habe ich das hier gefunden:
+
+![Mittel (IMG_6262)](https://github.com/user-attachments/assets/0d0e0fb3-3389-405e-9593-a91cc261354e)
+
+Die Boards werden auf [ebay](https://www.ebay.de/itm/166160863000) verkauft. Wer den ESP-02S einsetzt sollte die unbedingt haben.
