@@ -100,6 +100,14 @@ Und Kabel natürlich. Seit ich bei AliExpress diese Kabel (28AWG) gefunden habe:
 
 ... kommt mit nichts anderes mehr unter den Lötkolben. Vorteil: sie sind mit Silikon ummantelt. Das kann man mit den Fingernägeln abisolieren und es ist sehr hitzefest. Sprich: selbst bei mehrmaligem An- und Ablöten schmilzt die Ummantelung nicht. Absolut empfehlenswert.
 
+## Gehäuse:
+
+Das Sensorgehäuse ist das teuerste Bauteil. Ich habe eine Ersatzgehäuse für einen TFA-Dostmann Wettersensor genommen - das war der billigste (ca. 12€)
+
+<img width="487" height="763" alt="Bildschirmfoto 2025-11-26 um 00 40 56" src="https://github.com/user-attachments/assets/34cf8915-a757-4c94-9ede-cce506911928" />
+
+Das Oberteil ist über ein Bajonett mit dem Boden verbunden. Innen ist eine kleine senkrechte Halterung für den Dostmann-Sensor. Dort habe ich die Platinen angebracht. 
+
 # Zusammenbau:
 
 
