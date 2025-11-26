@@ -62,7 +62,7 @@ Das Ergebnis ist vielleicht nicht immer "clean code", es ist vielleicht nicht im
 ***
 
 # Quick Links
-- [[1. Kapitel: Home]] - Über den Wettersensor
-- [[2. Kapitel: Hardware]] — Aufbau, Zusammenspiel der Komponenten
-- [[3. Kapitel: Software]] — Programmierung
-- [[4. Kapitel: System]] — Integration in das Smarthome
+- [[Home]] - Über den Wettersensor
+- [[Hardware]] — Aufbau, Zusammenspiel der Komponenten
+- [[Software]] — Programmierung
+- [[System]] — Integration in das Smarthome-System (Homeassistant)
