@@ -50,7 +50,7 @@ Folgende Hardware wird benötigt:
 
 ## BME280
 
-Der BME280 misst Temperatur, Luftdruck und Luftfeuchtigkeit. Es gibt ihn für 3,3V und 5V. Da der ESP mit 3,3V arbeitet sollte der BME dieselbe Spannung nutzen. Es gibt auch einen BMP280 - ACHTUNG: Verwechslungsgefahr – dieser misst nur Temperatur und Luftdruck. Keine Luftfeuchtigkeit!
+Der BME280 misst Temperatur, Luftdruck und Luftfeuchtigkeit. Es gibt ihn für 3,3V und 5V. Da der ESP mit 3,3V arbeitet sollte der BME dieselbe Spannung nutzen. Es gibt auch einen BM**P**280 - ACHTUNG: Verwechslungsgefahr – dieser misst nur Temperatur und Luftdruck. Keine Luftfeuchtigkeit!
 
 <img width="447" height="452" alt="Bildschirmfoto 2025-11-26 um 00 35 27" src="https://github.com/user-attachments/assets/ddaf8f76-96b9-4f76-a024-59761e7bd4c5" />
 
