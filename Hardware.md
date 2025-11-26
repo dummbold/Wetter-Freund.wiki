@@ -23,7 +23,7 @@ Sie sind für die senkrechte Montage auf einem Board gedacht. Meine Versuche ein
 
 ![Mittel (IMG_6262)](https://github.com/user-attachments/assets/0d0e0fb3-3389-405e-9593-a91cc261354e)
 
-Diese kleinen Breakout Boards werden für wenig Geld auf [ebay](https://www.ebay.de/itm/166160863000) verkauft. Wer den ESP-02S einsetzt sollte die unbedingt haben.
+Diese kleinen Breakout Boards für den ESP und verschiedenen baugleich Chips werden für wenig Geld auf [ebay](https://www.ebay.de/itm/166160863000) verkauft. Man kann darauf sogar eine PWM-Schaltung realisieren (vermutlich für den Modellbau). Wer den ESP-02S einsetzt sollte die unbedingt besorgen.
 
 ## Buck-Konverter:
 
