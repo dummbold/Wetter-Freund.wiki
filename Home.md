@@ -46,9 +46,19 @@ Er misst Temperatur, Luftdruck und Luftfeuchtigkeit und errechnet daraus weitere
 
 # Funktionen
 
-Der Wetter•Freund bietet eine Unzahl von Funktionen zur Einbindung ins Smarthome:
+Der Wetter•Freund bietet eine Unzahl von Funktionen zur Einbindung ins Smarthome, die man bei kommerziellen Produkten vergeblich sucht:
 
-- 
+- Vorschau der Messdaten
+- Berechnete Daten (Barometer, Taupunkt, Wetterwarnungen)
+- Standort (manuelle Eingabe)
+- MQTT mit Auswahl der zu sendenden Parameter
+- Verschiedene Techniken für Logs (Weblog auf dem ESP, Syslog und MQTT)
+- Direktansicht des Weblogs
+- Telemetriedaten des ESP
+- OTA - Update über WLAN!
+- JSON
+- RESET des ESP mit Rückfall auf den Access Point
+
 
 # Über die Nutzung von KI
 
