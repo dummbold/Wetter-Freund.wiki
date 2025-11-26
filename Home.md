@@ -68,7 +68,7 @@ Wer eine Wetterstation im Markt findet die alles das kann ... der darf sie behal
 
 # Wie geht es weiter:
 
-Ein Lichtsensor für Helligkeit und UV ist bereits in Arbeit. Regen- und Windsensoren wären wichtig, aber das ist nicht einfach – ich verfolge gerade innovativen Lösungen. Vor allem möchte ich keine hunderte von Euros investieren.
+Ein Lichtsensor für Helligkeit und UV ist bereits in Arbeit. Regen- und Windsensoren wären wichtig, aber das ist nicht einfach – ich verfolge gerade innovative Lösungen. Vor allem möchte ich keine hunderte von Euros investieren!
 
 # Über die Nutzung von KI:
 
