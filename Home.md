@@ -44,6 +44,12 @@ Wer sich mit Smarthome beschäftigt und verschiedene Automatisierungen anstrebt 
 
 Er misst Temperatur, Luftdruck und Luftfeuchtigkeit und errechnet daraus weitere Werte. Die Software dient in erster Linie dem Monitoring und der Administration. Deshalb ist es kein typisches "Wetter-Dashboard". Aber ich habe schon Wert darauf gelegt, dass man es gerne anschaut. Dazu ist es 100% responsiv und gut für das Smartphone-Display geeignet.
 
+# Funktionen
+
+Der Wetter•Freund bietet eine Unzahl von Funktionen zur Einbindung ins Smarthome:
+
+- 
+
 # Über die Nutzung von KI
 
 Aus meinem Studium und meiner Berufstätigkeit beherrsche ich mehrere Computersprachen inklusive HTML. Das sind aber alles alte Sprachen der 3. Generation. Selbst gecodet habe ich seit gefühlt 200 Jahren nicht mehr.
