@@ -45,8 +45,7 @@ Wenn ihr kein solches Netzteil habt: Fragt im Bekanntenkreis - oder macht einen 
 USB ist übrigens keine Option (ausser ihr nehmt einen anderen ESP auf einem Development-Board mit USB). Denn USB benötigt neben + und GND noch zwei Kabel zur Datenübertragung zwischen Netzteil und Verbraucher. Ohne Daten kein Strom.
 
 ## ... und ausserdem:
-
-Man benötigt noch Lochrasterplatinen (6x28), Kabelklemmen, optional eine LED für die Illumination, optional Schraubklemmen (Terminal Block) und ebenfalls optional JST-Stecker und Buchsen im Rastermaß der Platine (2,54mm). Dazu braucht man aber eine Crimpzange! Steckerleisten können nicht schaden falls man mal eine Komponente austauschen muss.
+Man benötigt noch Lochrasterplatinen (6x28 Löcher ≘ 20x80mm), optional eine LED für die Illumination, optional Schraubklemmen (Terminal Block) und ebenfalls optional JST-Stecker und Buchsen im Rastermaß der Platine (2,54mm). Dazu braucht man aber eine Crimpzange! Steckerleisten können nicht schaden falls man mal eine Komponente austauschen muss.
 
 Und Kabel natürlich. Seit ich bei AliExpress diese Kabel (28AWG) gefunden habe:
 
