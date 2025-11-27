@@ -42,7 +42,17 @@ Se riscontri problemi o hai suggerimenti, ti invitiamo a condividere la tua espe
 
 Wer sich mit Smarthome beschäftigt und verschiedene Automatisierungen anstrebt benötigt irgendwann eine eigene Umweltsensorik. Hier ist mein erstes Projekt in diesem Bereich: ein Wettersensor.
 
-Er misst Temperatur, Luftdruck und Luftfeuchtigkeit und errechnet daraus weitere Werte. Die Software dient in erster Linie dem Monitoring und der Administration. Deshalb ist es kein typisches "Wetter-Dashboard". Aber ich habe schon Wert darauf gelegt, dass man es gerne anschaut. Dazu ist es 100% responsiv und gut für das Smartphone-Display geeignet.
+Er misst Temperatur, Luftdruck und Luftfeuchtigkeit und errechnet daraus weitere Werte. Die Software hat eine Benutzeroberfläche die in erster Linie dem Monitoring und der Administration dient. Deshalb ist es kein typisches "Wetter-Dashboard". Aber ich habe schon Wert darauf gelegt, dass man es gerne anschaut. Dazu ist es 100% responsiv und gut für das Smartphone-Display geeignet.
+
+# Meine Philosophie:
+
+Meiner Ansicht nach muss jedes Gerät in einem smarten Netzwerk autonom laufen und es muss eine eigene Benutzeroberfläche haben. Bei irgendwelchen Probleme möchte ich über die jeweilige IP auf jedes Gerät direkt zugreifen, um die Ursache des Problems zu finden. Dazu sind Logs ganz wichtig – aber nicht irgendwo hinter einem zwei Meter langen Shell-Befehl versteckt. Sie müssen direkt in der Benutzeroberfläche verankert sein.
+
+Ausserdem soll jedes Gerät von den Messwerten abgeleitete oder berechnete Werte selbst generieren und wenn möglich und nötig auch autonom seine eigenen Werte speichern. Diese Verteilung erhöht die Wahrscheinlichkeit von Ausfällen – diese haben aber immer eine geringere Auswirkung auf das Gesamtsystem als der Ausfall des zentralen Servers über den ALLES läuft. Es ist eine Frage der Resilienz des Gesamtsystems. Oder anders gesagt: manche Menschen haben einen Stall voller Kaninchen - ich habe ein Regal voller Server.
+
+Da ich viele verschiedene Geräte baue beschäftige ich mich eine gewissen Zeit mit jedem Gerät. Wenn es fertig ist vergesse ich natürlich die Details wieder. Deshalb muss die Oberfläche so gestaltet sein, dass ich sie auch in 10 Jahren noch verstehe, wenn ich mich mit etwas völlig anderem beschäftige – und irgendwann (hoffentlich später als früher) muss jemand den ganzen Kram übernehmen und damit klarkommen! Diese Nachhaltigkeit vor dem Hintergrund meiner eigenen Endlichkeit ist mir sehr wichtig.
+
+Hinsichtlich des Anschlusses an die Smarthome-Zentrale konzentriere ich mich auf MQTT und JSON. Ich bin da selbst noch nicht so wirklich entschieden ob ich nur auf eine Technik setzen soll – vielleicht ist eine Mischung beider sinnvoll – vor allem in einem verteilten Netzwerk mit mehreren Servern das ich gerade aufbaue. Mit JSON stellt das Endgerät die direkte Verbindung zu "seinem" Server her. Hingegen läuft MQTT über einen dezidierten MQTT-Broker (Raspberry Pi Zero 2). Dieser Weg bietet sich an wenn Informationen überall im Netzwerk zeitkritisch zur Verfügung stehen müssen (z.B. wird die Aussentemperatur von mehreren Geräten genutzt). Aber hier ist ein weiteres Gerät involviert.
 
 # Funktionen:
 
