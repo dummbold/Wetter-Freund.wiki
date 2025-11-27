@@ -74,7 +74,8 @@ Wichtig sind hierbei die Brücken am BME280: CSB->GND und SDO->VCC. Damit wird d
 
 ## Aufbau
 
-Text
+Bei der Konstruktion muss darauf geachtet werden, dass eine möglicherweise entstehende Wärmeentwicklung des Buck-Konverters nicht den Temperatursensor beeinträchtigt. Deshalb ist der Konverter ganz oben auf der langen Platine angebracht. Der BME280 dagegen auf der Rückseite des Halters ganz unten - direkt über einem Lufteinlass. Alle Bauteile wurden auf Steckplätze gesetzt, sodaß man sie auch entnehmen kann - bis auf den BME280. Das liegt am mangelnden Platz. Auf einem Steckplatz gesetzt war es nicht möglich das Gehäuse zu schließen, denn er stand zu weit nach aussen. Aus praktischen Gründen habe ich auf beiden Platinen JST-Stecker angebracht und ein vieradriges Kabel zwischen Platine und Sensor verlegt (+, GND, SCL und SDA).
+
 ![Mittel (IMG_6247)](https://github.com/user-attachments/assets/cec7bfee-f5df-4560-80a9-87a20de4840e)
 ![Mittel (IMG_6248)](https://github.com/user-attachments/assets/6b4cb2c1-536a-458c-95b7-3e5f04fd82b7)
 ![Mittel (IMG_6249)](https://github.com/user-attachments/assets/6614e224-4c92-4c73-a65a-9dd624d52169)
