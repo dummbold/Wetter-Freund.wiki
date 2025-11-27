@@ -89,5 +89,12 @@ Die Abschirmung der Elektronik gegen die Umwelteinflüsse gestaltet sich schwier
 
 https://github.com/user-attachments/assets/e7925cdc-a86e-41e4-bb13-2b98c36f8a21
 
+***
+
+# Quick Links
+- [[Home]] - Über den Wettersensor
+- [[Hardware]] — Aufbau, Zusammenspiel der Komponenten
+- [[Software]] — Programmierung
+- [[System]] — Integration in das Smarthome-System (Homeassistant)
 
 
