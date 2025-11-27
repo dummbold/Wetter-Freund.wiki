@@ -60,6 +60,7 @@ Der Wetter•Freund bietet eine Unzahl von Funktionen zur Einbindung ins Smartho
 - OTA - Update über WLAN! Direkt von Arduino oder über das Einspielen einer .bin-Datei.
 - JSON (Link zur Ansicht der /json-Seite ist natürlich eingebaut)
 - RESET des ESP mit EEPROM-Löschung und Rückfall auf den Access Point
+- Responsive Oberfläche - perfekt auch für die Nutzung auf dem Smartphone
 - RESET-Knopf am Sensor selbst - wenn gar nichts mehr geht mit gedrücktem Knopf starten und der AP öffnet sich
 - Professionelles Gehäuse - regen- und windsicher, aber es behindert die Messung nicht
 - optional: Illumination mit einer LED zur Vermeidung von Kollisionen mit Fluggeräten aller Art 😉
