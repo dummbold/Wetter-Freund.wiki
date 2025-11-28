@@ -19,8 +19,7 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
   - Daraus ergibt sich der aktuelle Dampfdruck in der Luft
   - Mit einer Umkehrformel wird die Taupunkttemperatur ermittelt
   - ... und für die Freaks hier die Formel:
-
-<img width="441" height="221" alt="Bildschirmfoto 2025-11-28 um 03 09 19" src="https://github.com/user-attachments/assets/7468be6f-fb1e-45b4-9783-ff855dcfd5d3" />
+  - <img width="441" height="221" alt="Bildschirmfoto 2025-11-28 um 03 09 19" src="https://github.com/user-attachments/assets/7468be6f-fb1e-45b4-9783-ff855dcfd5d3" />
 
 <img width="487" height="640" alt="Mittel (2  Einstellungen)" src="https://github.com/user-attachments/assets/f8ff5b08-1a10-485d-b2b7-36b0ab4479d5" />
 <img width="640" height="533" alt="Mittel (3  System)" src="https://github.com/user-attachments/assets/bb89ff7c-92c7-4d9f-bf9f-ca02a4ff6ecd" />
