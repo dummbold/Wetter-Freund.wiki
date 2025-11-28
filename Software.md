@@ -1,5 +1,5 @@
 
-# Die Startseite 🌡️
+# Startseite 🌡️
 
 <img width="640" height="332" alt="Mittel (1-Daten)" src="https://github.com/user-attachments/assets/fc07e699-2c9f-4a28-9212-3c7fceb5b1b4" />
 
@@ -39,7 +39,7 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 
 (P.S.: ich habe von den Berechnungen keine Ahnung und vertraue da voll auf die Kompetenz der KI. Anfragen zu diesem Thema kann ich nicht beantworten. Aber wenn jemand eine fundiert bessere Lösung hat kann ich sie gerne einbauen.)
 
-# Die Einstellungen ⚙️
+# Einstellungen ⚙️
 
 <img width="487" height="640" alt="Mittel (2  Einstellungen)" src="https://github.com/user-attachments/assets/f8ff5b08-1a10-485d-b2b7-36b0ab4479d5" />
 
