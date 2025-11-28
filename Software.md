@@ -66,23 +66,18 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
   - Topic: bme280/temperature<br>
     Payload: 21.45|2025-11-28T22:03:15Z<br>
     _(Die Einheit ist °C)_
-
   - Topic: bme280/humidity<br>
     Payload: 65.30|2025-11-28T22:03:15Z<br>
     _(Die Einheit ist %)_
-
   - Topic: bme280/pressure<br>
     Payload: 1013.25|2025-11-28T22:03:15Z<br>
     _(Die Einheit ist hPa)_
-
   - Topic: bme280/barometer<br>
     Payload: 2|2025-11-28T22:03:15Z<br>
     _(Der übermittelte Wert ist -3...3)_
-
   - Topic: bme280/dewpoint<br>
     Payload: 14.82|2025-11-28T22:03:15Z<br>
     _(Die Einheit ist °C)_
-
   - Topic: bme280/warning<br>
     Payload: 0|2025-11-28T22:03:15Z<br>
     _(Der übermittelte Wert ist 1-4 oder default)_
