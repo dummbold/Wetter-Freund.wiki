@@ -1,5 +1,14 @@
+# Installation der Software
 
-# Startseite 🌡️
+Wer so etwas noch nie gemacht hat muss wissen, dass man ESP (und andere Microcontroller) mit einem USB-Adapter flashen muss. Diese Adapter bekommt man in unterschiedlicher Qualität und zu unterschiedlichen Preisen. Wichtig bei der Auswahl: mit einem CH340G-Chip hat der Adapter eine hohe Kompatibilität zu vielen Microcontrollern. Billige Adapter haben zudem oft das Problem dass sie zu wenig Leistung haben: man kann den Chip damit flashen, aber ihn anschließend nicht betreiben (Check, anmelden am WLAN).
+
+Die Software des Wetter•Freund hat eine serielle Ausgabe eingebaut. Nach dem initialen Flashen kann man in Arduino den seriellen Monitor einschalten und sieht dann einige relevante Informationen die zeigen ob es dem Kleinen gut geht und ob die WLAN-Verbindung hergestellt werden kann. Dazu ist aber leistungsstarker Adapter notwendig!
+
+![USB](https://github.com/user-attachments/assets/9e42df01-6b29-46a2-923b-af35f38cdf8e)
+
+Sollte man später ein Update installieren wollen wird man das in der Regel OTA (Over-The-Air) machen. Dieses Feature ist in der Software eingebaut! Dann kann man natürlich keine serielle Ausgabe mehr erzeugen. Das ist aber auch nicht nötig, denn das WebUI zeigt die wichtigsten Telemetriedaten an.
+
+## Startseite 🌡️
 
 <img width="640" height="332" alt="Mittel (1-Daten)" src="https://github.com/user-attachments/assets/fc07e699-2c9f-4a28-9212-3c7fceb5b1b4" />
 
@@ -39,7 +48,7 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 
 (P.S.: ich habe von den Berechnungen keine Ahnung und vertraue da voll auf die Kompetenz der KI. Anfragen zu diesem Thema kann ich nicht beantworten. Aber wenn jemand eine fundiert bessere Lösung hat kann ich sie gerne einbauen.)
 
-# Einstellungen ⚙️
+## Einstellungen ⚙️
 
 <img width="487" height="640" alt="Mittel (2  Einstellungen)" src="https://github.com/user-attachments/assets/f8ff5b08-1a10-485d-b2b7-36b0ab4479d5" />
 
@@ -55,10 +64,10 @@ String getWarningIcon(int warning) {
     default: return "—";
 
 
-# Systeminformationen 📊
+## Systeminformationen 📊
 <img width="640" height="533" alt="Mittel (3  System)" src="https://github.com/user-attachments/assets/bb89ff7c-92c7-4d9f-bf9f-ca02a4ff6ecd" />
 
-# Weblog 🗒️
+## Weblog 🗒️
 
 <img width="451" height="640" alt="Mittel (4-Log)" src="https://github.com/user-attachments/assets/5467e67c-ea12-4cff-9dcc-04eeec436106" />
 
