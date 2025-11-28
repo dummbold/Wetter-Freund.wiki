@@ -52,6 +52,11 @@ Auf
 
 <img width="451" height="640" alt="Mittel (4-Log)" src="https://github.com/user-attachments/assets/5467e67c-ea12-4cff-9dcc-04eeec436106" />
 
+# Responsivität
+
+Das WebUI ist 100% responsiv und optimiert für die Anzeige auf einem Smartphone (deshalb die Icons als Tab-Kennzeichnung). Wenn man die Website auf den Desktop legt (bei Android und iOS möglich) wird sie wie eine App behandelt. Man sieht sie auch ohne Browserelemente. Eine App ist also nicht notwendig. Und wer von Unterwegs auf den Sensor schauen möchte sollte sich eine VPN-Verbindung auf dem Router einrichten. Damit kann er problemlos und sicher auf sein Hausnetz zugreifen. Wie ich immer sage:
+
+"Apps und Clouddienste werden grundsätzlich überbewertet. Das benötigen nur die Anbieter, weil sie unsere Daten sammeln wollen. Der Nutzer braucht es nicht."
 
 ***
 
