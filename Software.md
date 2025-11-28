@@ -65,29 +65,32 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
 - Die folgende Tabelle zeigt die sechs Messwerte die über MQTT gesendet werden können. Mit dem Auswahlfeld "Speichern" setzt man selektiv das -r flag. Das weist den Broker an den Wert zu speichern. MQTT sendet folgende Topics:
   - Topic: bme280/temperature<br>
     Payload: 21.45|2025-11-28T22:03:15Z<br>
-    (Die Temperatureinheit ist °C)
+    _(Die Einheit ist °C)_
 
-  - Topic: bme280/humidity
-  - Payload: 65.30|2025-11-28T22:03:15Z
+  - Topic: bme280/humidity<br>
+    Payload: 65.30|2025-11-28T22:03:15Z<br>
+    _(Die Einheit ist %)_
 
-  - Topic: bme280/pressure
-  - Payload: 1013.25|2025-11-28T22:03:15Z
+  - Topic: bme280/pressure<br>
+    Payload: 1013.25|2025-11-28T22:03:15Z<br>
+    _(Die Einheit ist hPa)_
 
-  - Topic: bme280/barometer
-  - Payload: 2|2025-11-28T22:03:15Z
+  - Topic: bme280/barometer<br>
+    Payload: 2|2025-11-28T22:03:15Z<br>
+    _(Der Übermittelte Wert ist -3...3)_
 
-  - Topic: bme280/dewpoint
-  - Payload: 14.82|2025-11-28T22:03:15Z
+  - Topic: bme280/dewpoint<br>
+    Payload: 14.82|2025-11-28T22:03:15Z<br>
+    _(Die Einheit ist °C)_
 
-  - Topic: bme280/warning
-  - Payload: 0|2025-11-28T22:03:15Z
-
-
-    case 1: return "🌧️";
-    case 2: return "🌨️";
-    case 3: return "🌫️";
-    case 4: return "❄️";
-    default: return "—";
+  - Topic: bme280/warning<br>
+    Payload: 0|2025-11-28T22:03:15Z<br>
+    _(Der Übermittelte Wert ist 1-4 oder default)_
+      - 1 = 🌧️ (Regenwarnung)
+      - 2 = 🌨️ (Schneewarnung)
+      - 3 = 🌫️ (Nebelwarnung)
+      - 4 = ❄️ (Eiswarnung)
+      - default = — (keine Warnung
 
 
 ## Systeminformationen 📊
