@@ -95,10 +95,18 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
 Hier kann der Standort und die Höhe über NN eingegeben. Das dient nur der Information. Zur Distributon an andere Geräte ist der Standort Teil der .JSON-Ausgabe. In MQTT wurde er nicht übernommen.
 
 4. Kachel - Logging:
-Es sind drei verschiedene Möglichkeiten eingebaut 
+Es sind drei verschiedene Möglichkeiten Für Logs eingebaut:
+ - Weblog:<br>
+   Die letzten 100 Logeinträge werden im RAM gespeichert und können im Log-Tab angeschaut werden.<br> 
+   Besonderheit: **Nur im Weblog** sieht man den Eintrag "MQTT Daten gesendet" wenn diese Funktion erfolgreich durchgeführt wurde.
+ - Syslog:<br>
+   Nutzer eines externen Logging-Servers (z.B. Graylog) können hier IP und Port des Servers eingeben
+ - MQTT-Log:<br>
+   Die Logeinträge können auch über MQTT versendet werden
 
+Folgende Lognachrichten werden erzeugt:
 
-Event | Level | Message
+**Event** | **Level** | **Message**
 -- | -- | --
 System | INFO | "System gestartet"
   | INFO | "AP-Modus gestartet"
