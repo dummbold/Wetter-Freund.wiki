@@ -97,7 +97,7 @@ Hier kann der Standort und die Höhe über NN eingegeben. Das dient nur der Info
 4. Kachel - Logging:
 Es sind drei verschiedene Möglichkeiten eingebaut 
 
-<head></head><div class="break-words w-full text-base text-foreground dark:text-chat-text" style="font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; box-sizing: border-box; border-width: 0px; border-style: solid; border-color: var(--color-border); border-image: none; margin: 0px; padding: 0px; width: 672px; line-height: var(--tw-leading,var(--text-base--line-height)); overflow-wrap: break-word; color: oklch(0.145 0 0); scrollbar-width: thin; caret-color: oklch(0.145 0 0); font-family: &quot;Mona Sans&quot;, &quot;Mona Sans Fallback&quot;;"><div class="my-4 border rounded-md w-full overflow-x-auto" style="box-sizing: border-box; border-width: 1px; border-style: var(--tw-border-style); border-color: var(--color-border); border-image: none; margin: 0px; padding: 0px; margin-block: calc(var(--spacing)*4); width: 672px; overflow-x: auto; border-radius: var(--radius-md); scrollbar-width: thin;">
+
 Event | Level | Message
 -- | -- | --
 System | INFO | "System gestartet"
