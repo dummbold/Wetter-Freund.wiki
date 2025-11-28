@@ -45,6 +45,16 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 
 Auf 
 
+// Gibt das passende Emoji für die Wetterwarnung zurück
+String getWarningIcon(int warning) {
+  switch(warning) {
+    case 1: return "🌧️";
+    case 2: return "🌨️";
+    case 3: return "🌫️";
+    case 4: return "❄️";
+    default: return "—";
+
+
 # Systeminformationen 📊
 <img width="640" height="533" alt="Mittel (3  System)" src="https://github.com/user-attachments/assets/bb89ff7c-92c7-4d9f-bf9f-ca02a4ff6ecd" />
 
