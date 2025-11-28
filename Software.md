@@ -16,10 +16,10 @@ Das Bild zeigt einen Adapter von [az-delivery.de](https://www.az-delivery.de/pro
 
 Die Startseite zeigt die gemessenen und berechneten Werte an:
 
-- Temperatur (gemessen)
-- Luftfeuchtigkeit (gemessen)
-- Luftdruck (gemessen)
-- Die Barometeranzeige wird gemäß metereologischer Regel berechnet. Dazu wird der Luftdruck der aktuellen Stunde rollierend gemittelt (arithmetisches Mittel). Das ist der aktuelle Stundenwert. Ausserdem werden die letzten Stundendurchschnitte der letzten beiden vorherigen Stunden gespeichert. Für die farbigen Punkte werden der Mittelwert der aktuellen Stunde und der Mittelwert der Stunde -2 verglichen nach folgendem Schema:
+- **Temperatur** (gemessen)
+- **Luftfeuchtigkeit** (gemessen)
+- **Luftdruck** (gemessen)
+- Die **Barometeranzeige** wird gemäß metereologischer Regel berechnet. Dazu wird der Luftdruck der aktuellen Stunde rollierend gemittelt (arithmetisches Mittel). Das ist der aktuelle Stundenwert. Ausserdem werden die letzten Stundendurchschnitte der letzten beiden vorherigen Stunden gespeichert. Für die farbigen Punkte werden der Mittelwert der aktuellen Stunde und der Mittelwert der Stunde -2 verglichen nach folgendem Schema:
   - Sehr stark steigend (+3): Druck steigt um >2,0 hPa → Hochdruckgebiet kommt
   - Stark steigend (+2): Druck steigt um 1,0-2,0 hPa → deutliche Wetterbesserung
   - Steigend (+1): Druck steigt um 0,5-1,0 hPa → leichte Besserung
@@ -27,13 +27,13 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
   - Fallend (-1): Druck fällt um 0,5-1,0 hPa → leichte Verschlechterung
   - Stark fallend (-2): Druck fällt um 1,0-2,0 hPa → deutliche Wetterverschlechterung
   - Sehr stark fallend (-3): Druck fällt um >2,0 hPa → Unwetter naht
-- Der Taupunkt wird ebenfalls berechnet nach folgendem Schema:
+- Der **Taupunkt** wird ebenfalls berechnet nach folgendem Schema:
   - Aus Temperatur und Luftfeuchtigkeit wird der Sättigungsdampfdruck berechnet
   - Daraus ergibt sich der aktuelle Dampfdruck in der Luft
   - Mit einer Umkehrformel wird die Taupunkttemperatur ermittelt
   - ... und für die Freaks hier die Formel:
 ><img width="441" height="221" alt="Bildschirmfoto 2025-11-28 um 03 09 19" src="https://github.com/user-attachments/assets/7468be6f-fb1e-45b4-9783-ff855dcfd5d3" />
-- Auch die Wetterwarnung wird berechnet und angezeigt nach folgendem Muster:
+- Auch die **Wetterwarnung** wird berechnet und angezeigt nach folgendem Muster:
   - Glatteis-Gefahr ❄️
     - Bedingung: Temperatur ≤ 2°C UND Luftfeuchtigkeit ≥ 85%
     - Grund: Bei hoher Feuchtigkeit und Frost bildet sich Eis auf Straßen
@@ -46,7 +46,7 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
   - Regen-Wahrscheinlichkeit 🌧️
     - Bedingung: Luftfeuchtigkeit ≥ 80% UND fallender Luftdruck
     - Grund: Hohe Feuchtigkeit + fallender Druck = Tiefdruckgebiet mit Niederschlag
-- Standort und Höhe des Sensors können in den Einstellungen eingetragen werden. Man kann sie einfach mit dem Smartphone und einer GPS-App ermitteln. Sie werden auf der Startseite angezeigt und stehen auch im JSON, sodaß andere Geräte darauf zugreifen können. Per MQTT werden sie nicht distribuiert, da sie sich nicht verändern.
+- **Standort und Höhe des Sensors** können in den Einstellungen eingetragen werden. Man kann sie einfach mit dem Smartphone und einer GPS-App ermitteln. Sie werden auf der Startseite angezeigt und stehen auch im JSON, sodaß andere Geräte darauf zugreifen können. Per MQTT werden sie nicht distribuiert, da sie sich nicht verändern.
 
 (P.S.: ich habe von den Berechnungen keine Ahnung und vertraue da voll auf die Kompetenz der KI. Anfragen zu diesem Thema kann ich nicht beantworten. Aber wenn jemand eine fundiert bessere Lösung hat kann ich sie gerne einbauen.)
 
