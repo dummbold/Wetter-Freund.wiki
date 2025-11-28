@@ -77,7 +77,7 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
 
   - Topic: bme280/barometer<br>
     Payload: 2|2025-11-28T22:03:15Z<br>
-    _(Der Übermittelte Wert ist -3...3)_
+    _(Der übermittelte Wert ist -3...3)_
 
   - Topic: bme280/dewpoint<br>
     Payload: 14.82|2025-11-28T22:03:15Z<br>
@@ -85,12 +85,16 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
 
   - Topic: bme280/warning<br>
     Payload: 0|2025-11-28T22:03:15Z<br>
-    _(Der Übermittelte Wert ist 1-4 oder default)_
+    _(Der übermittelte Wert ist 1-4 oder default)_
       - 1 = 🌧️ (Regenwarnung)
       - 2 = 🌨️ (Schneewarnung)
       - 3 = 🌫️ (Nebelwarnung)
       - 4 = ❄️ (Eiswarnung)
-      - default = — (keine Warnung
+      - default = — (keine Warnung)
+  - Mit dem grünen Button wird die Einstellung gespeichert und bei der nächsten Sendung (1x pro Minute) berücksichtigt.
+  - Durch die Aktivierung des Auswahlfeldes für HAOS sendet der Wetter•Freund mit der nächsten Betätigung des grünen MQTT-Buttons die "HAOS-Auto-Discovery". Das ist eine Folge von MQTT-Topics, die HAOS empfängt und darauf hin den Sensor und die Entitäten für alle sechs Wetter•Freund Parameter anlegt. Es werden automatisch alle sechs Parameter als Entitäten angelegt, jedoch werden nur die Inhalte gesendet die in der Tabelle darüber aktiviert wurden. Nicht benötigte Entitäten können in HAOS gelöscht werden - man kann sie aber auch einfach belassen. Wer den MQTT-Broker von HAOS nicht nutzt ignoriert das Feld einfach. Das Feld muss also nur unter folgenden Voraussetzungen aktiviert werden:
+    - Der Nutzer hat den MQTT-Broker in HAOS aktiviert
+    - Der Wetter•Freund wird erstmalig am Broker angemeldet (oder der Broker in HAOS wurde neu aufgesetzt)
 
 
 ## Systeminformationen 📊
