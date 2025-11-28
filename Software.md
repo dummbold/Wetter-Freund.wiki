@@ -54,11 +54,34 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 
 <img width="487" height="640" alt="Mittel (2  Einstellungen)" src="https://github.com/user-attachments/assets/f8ff5b08-1a10-485d-b2b7-36b0ab4479d5" />
 
-Auf 
+1. Kachel - WLAN:
+Hier kann man den Namen und das Passwort des WLANs eingeben. Das könnte nötig sein wenn sich das WLAN oder das Passwort ändert. Man muss dann nicht über den AP-Modus gehen sondern kann das hier direkt machen.
 
-// Gibt das passende Emoji für die Wetterwarnung zurück
-String getWarningIcon(int warning) {
-  switch(warning) {
+2. Kachel - MQTT:
+Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr selektiv. 
+- Neben der Kachelüberschrift sieht man einen Button der anzeigt ob die Verbindung zum Broker aktiv ist.
+- Die MQTT-Funktion muss aktiviert werden
+- In der Regel ist ein Nutzername und ein Passwort erforderlich, man kann beides aber weglassen und sich als "anonymus" beim Broker melden. Diese Funktion muss aber im Broker freigegeben sein.
+- Die folgende Tabelle zeigt die sechs Messwerte die über MQTT gesendet werden können. Mit dem Auswahlfeld "Speichern" setzt man selektiv das -r flag. Das weist den Broker an den Wert zu speichern. MQTT sendet folgende Topics:
+  - Topic: bme280/temperature
+  - Payload: 21.45|2025-11-28T22:03:15Z
+
+  - Topic: bme280/humidity
+  - Payload: 65.30|2025-11-28T22:03:15Z
+
+  - Topic: bme280/pressure
+  - Payload: 1013.25|2025-11-28T22:03:15Z
+
+  - Topic: bme280/barometer
+  - Payload: 2|2025-11-28T22:03:15Z
+
+  - Topic: bme280/dewpoint
+  - Payload: 14.82|2025-11-28T22:03:15Z
+
+  - Topic: bme280/warning
+  - Payload: 0|2025-11-28T22:03:15Z
+
+
     case 1: return "🌧️";
     case 2: return "🌨️";
     case 3: return "🌫️";
