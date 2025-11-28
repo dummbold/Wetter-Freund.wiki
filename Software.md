@@ -63,8 +63,7 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
 - Die MQTT-Funktion muss aktiviert werden
 - In der Regel ist ein Nutzername und ein Passwort erforderlich, man kann beides aber weglassen und sich als "anonymus" beim Broker melden. Diese Funktion muss aber im Broker freigegeben sein.
 - Die folgende Tabelle zeigt die sechs Messwerte die über MQTT gesendet werden können. Mit dem Auswahlfeld "Speichern" setzt man selektiv das -r flag. Das weist den Broker an den Wert zu speichern. MQTT sendet folgende Topics:
-  - Topic: bme280/temperature
-  - Payload: 21.45|2025-11-28T22:03:15Z
+  - Topic: bme280/temperature<br>Payload: 21.45|2025-11-28T22:03:15Z
 
   - Topic: bme280/humidity
   - Payload: 65.30|2025-11-28T22:03:15Z
