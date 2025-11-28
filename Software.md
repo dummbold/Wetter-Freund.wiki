@@ -1,5 +1,22 @@
 
 <img width="640" height="332" alt="Mittel (1-Daten)" src="https://github.com/user-attachments/assets/fc07e699-2c9f-4a28-9212-3c7fceb5b1b4" />
+
+Die Startseite zeigt die gemessenen und berechneten Werte an:
+
+- Temperatur (gemessen)
+- Luftfeuchtigkeit (gemessen)
+- Luftdruck (gemessen)
+- Die Barometeranzeige wird gemäß metereologischer Regel berechnet. Dazu wird der Luftdruck der aktuellen Stunde rollierend gemittelt (arithmetisches Mittel). Das ist der aktuelle Stundenwert. Ausserdem werden die letzten Stundendurchschnitte der letzten beiden vorherigen Stunden gespeichert. Für die farbigen Punkte werden der Mittelwert der aktuellen Stunde und der Mittelwert der Stunde -2 verglichen nach folgendem Schema:
+
+>Sehr stark steigend (+3): Druck steigt um >2,0 hPa → Hochdruckgebiet kommt
+>Stark steigend (+2): Druck steigt um 1,0-2,0 hPa → deutliche Wetterbesserung
+>Steigend (+1): Druck steigt um 0,5-1,0 hPa → leichte Besserung
+>Stabil (0): Änderung <0,5 hPa → gleichbleibendes Wetter
+>Fallend (-1): Druck fällt um 0,5-1,0 hPa → leichte Verschlechterung
+>Stark fallend (-2): Druck fällt um 1,0-2,0 hPa → deutliche Wetterverschlechterung
+>Sehr stark fallend (-3): Druck fällt um >2,0 hPa → Unwetter naht
+
+
 <img width="487" height="640" alt="Mittel (2  Einstellungen)" src="https://github.com/user-attachments/assets/f8ff5b08-1a10-485d-b2b7-36b0ab4479d5" />
 <img width="640" height="533" alt="Mittel (3  System)" src="https://github.com/user-attachments/assets/bb89ff7c-92c7-4d9f-bf9f-ca02a4ff6ecd" />
 <img width="451" height="640" alt="Mittel (4-Log)" src="https://github.com/user-attachments/assets/5467e67c-ea12-4cff-9dcc-04eeec436106" />
