@@ -37,6 +37,8 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
     - Grund: Hohe Feuchtigkeit + fallender Druck = Tiefdruckgebiet mit Niederschlag
 - Standort und Höhe des Sensors können in den Einstellungen eingetragen werden. Man kann sie einfach mit dem Smartphone und einer GPS-App ermitteln. Sie werden auf der Startseite angezeigt und stehen auch im JSON, sodaß andere Geräte darauf zugreifen können. Per MQTT werden sie nicht distribuiert, da sie sich nicht verändern.
 
+(P.S.: ich habe von den Berechnungen keine Ahnung und vertraue da voll auf die Kompetenz der KI. Anfragen zu diesem Thema kann ich nicht beantworten. Aber wenn jemand eine fundiert bessere Lösung hat kann ich sie gerne einbauen.)
+
 # Die Einstellungen ⚙️
 
 <img width="487" height="640" alt="Mittel (2  Einstellungen)" src="https://github.com/user-attachments/assets/f8ff5b08-1a10-485d-b2b7-36b0ab4479d5" />
