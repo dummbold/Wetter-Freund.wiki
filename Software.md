@@ -20,19 +20,19 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
   - Mit einer Umkehrformel wird die Taupunkttemperatur ermittelt
   - ... und für die Freaks hier die Formel:
 ><img width="441" height="221" alt="Bildschirmfoto 2025-11-28 um 03 09 19" src="https://github.com/user-attachments/assets/7468be6f-fb1e-45b4-9783-ff855dcfd5d3" />
-- Auch die Wetterwarnung wird berechnet nach folgendem Muster:
+- Auch die Wetterwarnung wird berechnet und angezeigt nach folgendem Muster:
   - Glatteis-Gefahr ❄️
     - Bedingung: Temperatur ≤ 2°C UND Luftfeuchtigkeit ≥ 85%
-    - Warum? Bei hoher Feuchtigkeit und Frost bildet sich Eis auf Straßen
-2. Nebel 🌫️
-Bedingung: Luftfeuchtigkeit ≥ 95% UND Temperatur ≥ Taupunkt - 1°C
-Warum? Wenn Temperatur fast am Taupunkt liegt, kondensiert Wasserdampf zu Nebel
-3. Schnee-Wahrscheinlichkeit ❄️
-Bedingung: Temperatur ≤ 2°C UND Luftfeuchtigkeit ≥ 70%
-Warum? Niederschlag bei Frost fällt als Schnee
-4. Regen-Wahrscheinlichkeit 🌧️
-Bedingung: Luftfeuchtigkeit ≥ 80% UND fallender Luftdruck
-Warum? Hohe Feuchtigkeit + fallender Druck = Tiefdruckgebiet mit Niederschlag
+    - Grund: Bei hoher Feuchtigkeit und Frost bildet sich Eis auf Straßen
+  - Nebel 🌫️
+    - Bedingung: Luftfeuchtigkeit ≥ 95% UND Temperatur ≥ Taupunkt - 1°C
+    - Grund: Wenn Temperatur fast am Taupunkt liegt, kondensiert Wasserdampf zu Nebel
+  - Schnee-Wahrscheinlichkeit 🌨️
+    - Bedingung: Temperatur ≤ 2°C UND Luftfeuchtigkeit ≥ 70%
+    - Grund: Niederschlag bei Frost fällt als Schnee
+  - Regen-Wahrscheinlichkeit 🌧️
+    - Bedingung: Luftfeuchtigkeit ≥ 80% UND fallender Luftdruck
+    - Grund: Hohe Feuchtigkeit + fallender Druck = Tiefdruckgebiet mit Niederschlag
 
 
 <img width="487" height="640" alt="Mittel (2  Einstellungen)" src="https://github.com/user-attachments/assets/f8ff5b08-1a10-485d-b2b7-36b0ab4479d5" />
