@@ -4,9 +4,11 @@ Wer so etwas noch nie gemacht hat muss wissen, dass man ESP (und andere Microcon
 
 Die Software des Wetter•Freund hat eine serielle Ausgabe eingebaut. Nach dem initialen Flashen kann man in Arduino den seriellen Monitor einschalten und sieht dann einige relevante Informationen die zeigen ob es dem Kleinen gut geht und ob die WLAN-Verbindung hergestellt werden kann. Dazu ist aber leistungsstarker Adapter notwendig!
 
+
 ![USB](https://github.com/user-attachments/assets/9e42df01-6b29-46a2-923b-af35f38cdf8e)
 
-Sollte man später ein Update installieren wollen wird man das in der Regel OTA (Over-The-Air) machen. Dieses Feature ist in der Software eingebaut! Dann kann man natürlich keine serielle Ausgabe mehr erzeugen. Das ist aber auch nicht nötig, denn das WebUI zeigt die wichtigsten Telemetriedaten an.
+
+Das Bild zeigt einen Adapter von [az-delivery.de](https://www.az-delivery.de/products/usb-ttl-adapter-3-3v-oder-5v-mit-ch340g-und-20cm-jumperkabel?_pos=3&_psq=usb+ada&_ss=e&_v=1.0), den ich selbst benutze und absolut empfehlen kann. Man sollte solche einen Adapter beim Fachhandel kaufen! Möchte man später ein Update installieren wird man das in der Regel OTA (Over-The-Air) machen. Dieses Feature ist in der Software eingebaut! Dann kann man natürlich keine serielle Ausgabe mehr erzeugen. Das ist aber auch nicht nötig, denn das WebUI zeigt die wichtigsten Telemetriedaten an.
 
 ## Startseite 🌡️
 
