@@ -91,6 +91,39 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
     - Der Nutzer hat den MQTT-Broker in HAOS aktiviert
     - Der Wetter•Freund wird erstmalig am Broker angemeldet (oder der Broker in HAOS wurde neu aufgesetzt)
 
+3. Kachel - Standort:
+Hier kann der Standort und die Höhe über NN eingegeben. Das dient nur der Information. Zur Distributon an andere Geräte ist der Standort Teil der .JSON-Ausgabe. In MQTT wurde er nicht übernommen.
+
+4. Kachel - Logging:
+Es sind drei verschiedene Möglichkeiten eingebaut 
+
+<head></head><div class="break-words w-full text-base text-foreground dark:text-chat-text" style="font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-stroke-width: 0px; text-decoration: none; box-sizing: border-box; border-width: 0px; border-style: solid; border-color: var(--color-border); border-image: none; margin: 0px; padding: 0px; width: 672px; line-height: var(--tw-leading,var(--text-base--line-height)); overflow-wrap: break-word; color: oklch(0.145 0 0); scrollbar-width: thin; caret-color: oklch(0.145 0 0); font-family: &quot;Mona Sans&quot;, &quot;Mona Sans Fallback&quot;;"><div class="my-4 border rounded-md w-full overflow-x-auto" style="box-sizing: border-box; border-width: 1px; border-style: var(--tw-border-style); border-color: var(--color-border); border-image: none; margin: 0px; padding: 0px; margin-block: calc(var(--spacing)*4); width: 672px; overflow-x: auto; border-radius: var(--radius-md); scrollbar-width: thin;">
+Event | Level | Message
+-- | -- | --
+System | INFO | "System gestartet"
+  | INFO | "AP-Modus gestartet"
+  | INFO | "WLAN verbunden: <IP>"
+  | ERROR | "WLAN-Verbindung fehlgeschlagen"
+Config | INFO | "Konfiguration gespeichert"
+  | INFO | "WLAN-Konfiguration gespeichert"
+  | INFO | "MQTT-Konfiguration gespeichert"
+  | INFO | "Standort gespeichert"
+  | INFO | "Logging-Konfiguration gespeichert"
+  | INFO | "EEPROM komplett gelöscht"
+MQTT | INFO | "MQTT verbunden"
+  | INFO | "MQTT Daten gesendet" (alle 5 Sek!)
+  | INFO | "HAOS Discovery gesendet"
+  | ERROR | "MQTT Fehler: <Fehlertext>"
+OTA | INFO | "OTA Upload gestartet: <filename>"
+  | INFO | "OTA Update gestartet: <type>"
+  | INFO | "OTA Update abgeschlossen"
+  | INFO | "OTA Update erfolgreich: <bytes> Bytes"
+  | ERROR | "OTA Update Begin fehlgeschlagen"
+  | ERROR | "OTA Write fehlgeschlagen"
+  | ERROR | "OTA Update fehlgeschlagen"
+  | ERROR | "OTA Fehler: <Fehlertext>"
+
+</div></div>
 
 ## Systeminformationen 📊
 <img width="640" height="533" alt="Mittel (3  System)" src="https://github.com/user-attachments/assets/bb89ff7c-92c7-4d9f-bf9f-ca02a4ff6ecd" />
