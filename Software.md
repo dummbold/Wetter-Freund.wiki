@@ -7,11 +7,11 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 - Luftfeuchtigkeit (gemessen)
 - Luftdruck (gemessen)
 - Die Barometeranzeige wird gemäß metereologischer Regel berechnet. Dazu wird der Luftdruck der aktuellen Stunde rollierend gemittelt (arithmetisches Mittel). Das ist der aktuelle Stundenwert. Ausserdem werden die letzten Stundendurchschnitte der letzten beiden vorherigen Stunden gespeichert. Für die farbigen Punkte werden der Mittelwert der aktuellen Stunde und der Mittelwert der Stunde -2 verglichen nach folgendem Schema:
- - Sehr stark steigend (+3): Druck steigt um >2,0 hPa → Hochdruckgebiet kommt
- - Stark steigend (+2): Druck steigt um 1,0-2,0 hPa → deutliche Wetterbesserung
- - Steigend (+1): Druck steigt um 0,5-1,0 hPa → leichte Besserung
- - Stabil (0): Änderung <0,5 hPa → gleichbleibendes Wetter
- - Fallend (-1): Druck fällt um 0,5-1,0 hPa → leichte Verschlechterung
+  - Sehr stark steigend (+3): Druck steigt um >2,0 hPa → Hochdruckgebiet kommt
+  - Stark steigend (+2): Druck steigt um 1,0-2,0 hPa → deutliche Wetterbesserung
+  - Steigend (+1): Druck steigt um 0,5-1,0 hPa → leichte Besserung
+  - Stabil (0): Änderung <0,5 hPa → gleichbleibendes Wetter
+  - Fallend (-1): Druck fällt um 0,5-1,0 hPa → leichte Verschlechterung
  - Stark fallend (-2): Druck fällt um 1,0-2,0 hPa → deutliche Wetterverschlechterung
  - Sehr stark fallend (-3): Druck fällt um >2,0 hPa → Unwetter naht
 
