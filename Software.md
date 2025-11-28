@@ -12,8 +12,8 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
   - Steigend (+1): Druck steigt um 0,5-1,0 hPa → leichte Besserung
   - Stabil (0): Änderung <0,5 hPa → gleichbleibendes Wetter
   - Fallend (-1): Druck fällt um 0,5-1,0 hPa → leichte Verschlechterung
- - Stark fallend (-2): Druck fällt um 1,0-2,0 hPa → deutliche Wetterverschlechterung
- - Sehr stark fallend (-3): Druck fällt um >2,0 hPa → Unwetter naht
+  - Stark fallend (-2): Druck fällt um 1,0-2,0 hPa → deutliche Wetterverschlechterung
+  - Sehr stark fallend (-3): Druck fällt um >2,0 hPa → Unwetter naht
 
 
 <img width="487" height="640" alt="Mittel (2  Einstellungen)" src="https://github.com/user-attachments/assets/f8ff5b08-1a10-485d-b2b7-36b0ab4479d5" />
