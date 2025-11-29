@@ -55,9 +55,11 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 <img width="487" height="640" alt="Mittel (2  Einstellungen)" src="https://github.com/user-attachments/assets/f8ff5b08-1a10-485d-b2b7-36b0ab4479d5" />
 
 1. Kachel - WLAN:
+
 Hier kann man den Namen und das Passwort des WLANs eingeben. Das könnte nötig sein wenn sich das WLAN oder das Passwort ändert. Man muss dann nicht über den AP-Modus gehen sondern kann das hier direkt machen.
 
 2. Kachel - MQTT:
+
 Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr selektiv. 
 - Neben der Kachelüberschrift sieht man einen Button der anzeigt ob die Verbindung zum Broker aktiv ist.
 - Die MQTT-Funktion muss aktiviert werden
@@ -92,10 +94,12 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
     - Der Wetter•Freund wird erstmalig am Broker angemeldet (oder der Broker in HAOS wurde neu aufgesetzt)
 
 3. Kachel - Standort:
+
 Hier kann der Standort und die Höhe über NN eingegeben. Das dient nur der Information. Zur Distributon an andere Geräte ist der Standort Teil der .JSON-Ausgabe. In MQTT wurde er nicht übernommen.
 
 4. Kachel - Logging:
-Es sind drei verschiedene Möglichkeiten Für Logs eingebaut:
+
+Es sind drei verschiedene Möglichkeiten für Logs eingebaut:
  - Weblog:<br>
    Die letzten 100 Logeinträge werden im RAM gespeichert und können im Log-Tab angeschaut werden.<br> 
    Besonderheit: **Nur im Weblog** sieht man den Eintrag "MQTT Daten gesendet" wenn diese Funktion erfolgreich durchgeführt wurde.
