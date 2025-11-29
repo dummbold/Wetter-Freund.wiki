@@ -135,14 +135,28 @@ OTA | INFO | "OTA Upload gestartet: <filename>"
   | ERROR | "OTA Update fehlgeschlagen"
   | ERROR | "OTA Fehler: <Fehlertext>"
 
-</div></div>
+Empfehlung:
+
+Das Weblog sollte immer eingeschaltet sein, dann sieht man im Log-Tab ob die MQTT-Topics sauber gesendet wurden. Da ist der der erste und wichtigste Hinweis auf ein Problem.
 
 ## Systeminformationen 📊
+
 <img width="640" height="533" alt="Mittel (3  System)" src="https://github.com/user-attachments/assets/bb89ff7c-92c7-4d9f-bf9f-ca02a4ff6ecd" />
+
+In der Tabelle sieht man zunächst verschiedene Telemetriedaten. Die CPU/RAM/FLASH-Lasten sollten eigentlich als mehrfarbige Balken dargestellt werden. Das hat aber den ESP am Ende überfordert - es war nicht mehr möglich ein Update per OTA einzuspielen. Dies als Hinweis an alle Programmierer die den Code verändern möchten. Mit dem aktuellen Sketch läuft der ESP-02S an seiner Leistungsgrenze!
+
+Für OTA-Updates gibt es zwei Wege: wenn sich Entwicklungs-Client und Sensor im selben Netzwerk befinden kann man das direkt über die Arduino-Oberfläche machen. Wenn sie in unterschiedlichen Netzwerken sind muss man eine .bin-Datei generieren und diese über die OTA-Schaltfläche hochladen.
+
+Der Link in JASON-API öffnet ein neues Browserfenster (IP/json) mit den distribuierten JSON-Strings
+
+Vorsicht beim RESET! Diese Funktion löscht alle Werte im EEPROM und startet den ESP komplett neu im AP-Modus. Es ist quasi ein kompletter Neuanfang!
+
 
 ## Weblog 🗒️
 
 <img width="451" height="640" alt="Mittel (4-Log)" src="https://github.com/user-attachments/assets/5467e67c-ea12-4cff-9dcc-04eeec436106" />
+
+Im Weblog sieht man die letzten 100 Logeinträge. Nur hier sieht man einen Eintrage jede Minute die nachweist ob die MQTT-Daten gesendet wurden. Man sollte das Weblog also immer aktiviert lassen.
 
 # Responsivität
 
