@@ -2,7 +2,7 @@
 
 Natürlich kann man die Wetterstation einfach so nutzen – ohne Anschluss an ein Smarthome-System. Die Oberfläche ist nicht besonders hübsch anzusehen, denn das würde die Leistungsgrenze des Microcontrollers übersteigen. Aber wer hier keine allzu großen ästhetischen Ansprüche hat kann sicher damit leben. 
 
-Dazu wurde die Software aber nicht entwickelt. Der Grundgedanke war, dass die eigene Oberfläche eine rein administrative Funktion hat und die Wetterstation ihre Daten an einen Smarthome-Server sendet. Dort kann man andere Sensoren integrieren (Wind, Regen, Licht) und ein anspruchsvolles Dashboard gestalten.
+Dazu wurde die Software aber nicht entwickelt. Der Grundgedanke war, dass die eigene Oberfläche eine rein administrative Funktion hat und die Wetterstation ihre Daten an einen Smarthome-Server sendet. Dort kann man andere Sensoren integrieren (Wind, Regen, Licht) und ein anspruchsvolles Dashboard gestalten. Aber wo steht, dass eine Administrationsoberfläche technisch-nüchtern-kalt aussehen muss.
 
 Vielleicht findet sich in der Community ein Entwickler, der die Software auf den ESP8685-WROOM-03 migriert. Dieser ESP ist baugleich mit dem ESP-02S aber ein deutlich leistungsstärkerer ESP32 - auch mit mehr Speicher. Hier ließe sich dann ein richtig schickes Dashboard bauen. Macht es gerne.
 
