@@ -97,7 +97,7 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
 
 3. Kachel - Standort:
 
-Hier kann der Standort und die Höhe über NN eingegeben. Das dient nur der Information. Zur Distributon an andere Geräte ist der Standort Teil der .JSON-Ausgabe. In MQTT wurde er nicht übernommen.
+Hier können der Standort und die Höhe über NN eingegeben werden. Das dient nur der Information. Zur Distributon an andere Geräte ist der Standort Teil der .JSON-Ausgabe. In MQTT wurde er nicht übernommen, da sich die Werte nicht ändern.
 
 4. Kachel - Logging:
 
