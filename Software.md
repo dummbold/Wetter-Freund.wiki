@@ -158,13 +158,13 @@ Vorsicht beim RESET! Diese Funktion löscht alle Werte im EEPROM und startet den
 
 <img width="451" height="640" alt="Mittel (4-Log)" src="https://github.com/user-attachments/assets/5467e67c-ea12-4cff-9dcc-04eeec436106" />
 
-Im Weblog sieht man die letzten 100 Logeinträge. Nur hier sieht man einen Eintrage jede Minute die nachweist ob die MQTT-Daten gesendet wurden. Man sollte das Weblog also immer aktiviert lassen.
+Im Weblog sieht man die letzten 100 Logeinträge. Nur hier sieht man einen Eintrage jede Minute der nachweist ob die MQTT-Daten gesendet wurden. Man sollte das Weblog also immer aktiviert lassen.
 
 # Responsivität
 
-Das WebUI ist 100% responsiv und optimiert für die Anzeige auf einem Smartphone (deshalb die Icons als Tab-Kennzeichnung). Wenn man die Website auf den Desktop legt (bei Android und iOS möglich) wird sie wie eine App behandelt. Man sieht sie auch ohne Browserelemente. Eine App ist also nicht notwendig. Und wer von Unterwegs auf den Sensor schauen möchte sollte sich eine VPN-Verbindung auf dem Router einrichten. Damit kann er problemlos und sicher auf sein Hausnetz zugreifen. Wie ich immer sage:
+Das WebUI ist 100% responsiv und optimiert für die Anzeige auf einem Smartphone. Aus diesem Grund wurden Icons als Tab-Kennzeichnung gewählt. Ausgeschriebene Begriffe (Daten, Einstellungen, System, Log) waren zu lang für die Tab-Leiste auf dem Smartphone-Screen. Wenn man die Website auf den Smartphone-Desktop legt (bei Android und iOS möglich) wird sie wie eine App behandelt. Man sieht die Seite jetzt ohne Browserelemente. Eine App ist also nicht nötig – man kann sich ganz schnell aus der Website seine eigene App bauen. Und wer von Unterwegs auf den Sensor schauen möchte sollte sich eine VPN-Verbindung auf dem Router einrichten. Damit kann er problemlos und sicher auf sein Hausnetz zugreifen. Wie ich immer sage:
 
-"Apps und Clouddienste werden grundsätzlich überbewertet. Das benötigen nur die Anbieter, weil sie unsere Daten sammeln wollen. Der Nutzer braucht es nicht."
+"Apps und Clouddienste werden grundsätzlich überbewertet. Das benötigen nur die Anbieter der Apps und Dienste, weil sie unsere Daten sammeln wollen. Der Nutzer braucht es nicht."
 
 ***
 
