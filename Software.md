@@ -1,5 +1,7 @@
 # Installation der Software
 
+Die Software wurde in **Arduino** programmiert. Man benötigt also die **Arduino IDE**, um die Software zu überspielen und zu verändern (wenn man das möchte).
+
 Wer so etwas noch nie gemacht hat muss wissen, dass man ESP (und andere Microcontroller) mit einem USB-Adapter flashen muss. Diese Adapter bekommt man in unterschiedlicher Qualität und zu unterschiedlichen Preisen. Wichtig bei der Auswahl: mit einem CH340G-Chip hat der Adapter eine hohe Kompatibilität zu vielen Microcontrollern. Billige Adapter haben zudem oft das Problem dass sie zu wenig Leistung haben: man kann den Chip damit flashen, aber ihn anschließend nicht betreiben (zur Prüfung und zum erstmaligen Anmelden am WLAN).
 
 Die Software des Wetter•Freund hat eine serielle Ausgabe eingebaut. Nach dem initialen Flashen kann man in Arduino den seriellen Monitor einschalten und sieht dann einige relevante Informationen die zeigen ob es dem Chip gut geht und ob die WLAN-Verbindung hergestellt werden kann. Dazu ist aber leistungsstarker Adapter notwendig!
