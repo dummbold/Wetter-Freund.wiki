@@ -139,7 +139,7 @@ OTA | INFO | "OTA Upload gestartet: <filename>"
 
 Empfehlung:
 
-Das Weblog sollte immer eingeschaltet sein, dann sieht man im Log-Tab ob die MQTT-Topics sauber gesendet wurden. Da ist der der erste und wichtigste Hinweis auf ein Problem.
+Das Weblog sollte immer eingeschaltet sein, dann sieht man im Log-Tab ob die MQTT-Topics sauber gesendet wurden. Das ist der der erste und wichtigste Hinweis auf ein Problem.
 
 ## Systeminformationen 📊
 
