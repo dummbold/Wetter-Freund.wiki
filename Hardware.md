@@ -36,7 +36,7 @@ Ich nutze meistens diese kleinen Konverter, die man mit einer Lötbrücke auf di
 
 ## Netzteil:
 
-Da gibt es keine Alternative: nehmt ein Netzteil/Ladekabel mit festem Kabel (nicht USB!) von einem **alten Handy**! Diese Netzteile sind nicht nur sehr gut stabilisiert, sondern sie pegeln sich selbständig auf den Verbraucher ein - sie sind ja eigentlich zum Laden der Akkus gedacht mit einer Ladespannung von 5V-7V.
+Da gibt es keine Alternative: nehmt ein Netzteil/Ladekabel mit festem Kabel (nicht USB!) von einem **alten Handy**! Diese Netzteile sind nicht nur sehr gut stabilisiert, sondern sie pegeln sich selbständig auf den Verbraucher ein - sie sind ja eigentlich zum Laden der Akkus gedacht mit einer Ladespannung von 5V-7V. Ältere Trafo-Netzteile sind nicht zu empfehlen. Sie haben unter Last einen deutlichen Spannungsabfall und sind immer so ausgelegt, dass sie unter der Last des dafür vorgesehenen Gerätes die Nennleistung bringen. Und diese kann erheblich sein! Ich habe 5V Netzteile die ohne Last rund 12V bringen. Mit dem dafür geeigneten Endgerät sinkt das dann auf 5V - ABER: der kleine ESP mit seinem Sensor zieht ja kaum Strom! Deshalb ist die Spannung zu hoch und der Buck-Konverter spielt dann Gartenheizung ...
 
 ![Mittel (IMG_6263)](https://github.com/user-attachments/assets/43fbfbbd-e6fe-47e3-b424-89b20d85ae89)
 
