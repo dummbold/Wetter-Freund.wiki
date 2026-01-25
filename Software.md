@@ -14,7 +14,7 @@ Das Bild zeigt einen Adapter von [az-delivery.de](https://www.az-delivery.de/pro
 
 # Überblick WebUI
 
-## Startseite 🌡️
+## Startseite
 
 <img width="640" height="589" alt="Mittel (Wetter•Freund-Daten 2)" src="https://github.com/user-attachments/assets/4c6394db-e1fc-432f-86cc-3c71101bfdeb" />
 
@@ -57,9 +57,9 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 
 (P.S.: ich habe von den Berechnungen keine Ahnung und vertraue da voll auf die Kompetenz der KI. Anfragen zu diesem Thema kann ich nicht beantworten. Aber wenn jemand eine fundiert bessere Lösung hat kann ich sie gerne einbauen.)
 
-## Einstellungen ⚙️
+## Einstellungen
 
-<img width="1866" height="4228" alt="Wetter•Freund-Einstellungen 2" src="https://github.com/user-attachments/assets/61e906a1-4ea6-4a52-a1f0-e144978cfe6b" />
+<img width="282" height="640" alt="Mittel (Wetter•Freund-Einstellungen 2)" src="https://github.com/user-attachments/assets/a3037990-80b8-4ad9-bddb-9bcd343adcb1" />
 
 1. Kachel - WLAN:
 
