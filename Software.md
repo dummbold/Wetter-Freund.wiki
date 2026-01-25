@@ -125,30 +125,37 @@ Es sind zwei verschiedene Möglichkeiten für Logs eingebaut:
 
 Folgende Lognachrichten werden erzeugt:
 
-**Event** | **Level** | **Message**
--- | -- | --
-System | INFO | "System gestartet"
-  | INFO | "AP-Modus gestartet"
-  | INFO | "WLAN verbunden: <IP>"
-  | ERROR | "WLAN-Verbindung fehlgeschlagen"
-Config | INFO | "Konfiguration gespeichert"
-  | INFO | "WLAN-Konfiguration gespeichert"
-  | INFO | "MQTT-Konfiguration gespeichert"
-  | INFO | "Standort gespeichert"
-  | INFO | "Logging-Konfiguration gespeichert"
-  | INFO | "EEPROM komplett gelöscht"
-MQTT | INFO | "MQTT verbunden"
-  | INFO | "MQTT Daten gesendet" (alle 5 Sek!)
-  | INFO | "HAOS Discovery gesendet"
-  | ERROR | "MQTT Fehler: <Fehlertext>"
-OTA | INFO | "OTA Upload gestartet: <filename>"
-  | INFO | "OTA Update gestartet: <type>"
-  | INFO | "OTA Update abgeschlossen"
-  | INFO | "OTA Update erfolgreich: <bytes> Bytes"
-  | ERROR | "OTA Update Begin fehlgeschlagen"
-  | ERROR | "OTA Write fehlgeschlagen"
-  | ERROR | "OTA Update fehlgeschlagen"
-  | ERROR | "OTA Fehler: <Fehlertext>"
+## Log-Meldungen
+
+| **Index** | **Kategorie** | **Level** | **Meldung** |
+|-------|-----------|-------|---------|
+| 0 | System | INFO | System gestartet |
+| 1 | System | INFO | Webserver gestartet |
+| 2 | System | INFO | EEPROM gelöscht |
+| 10 | WLAN | INFO | WLAN verbunden |
+| 11 | WLAN | ERROR | WLAN-Verbindung fehlgeschlagen |
+| 12 | WLAN | INFO | Access Point Modus gestartet |
+| 13 | WLAN | INFO | WLAN-Konfiguration gespeichert |
+| 20 | OTA | INFO | OTA Update gestartet |
+| 21 | OTA | INFO | OTA Update erfolgreich |
+| 22 | OTA | ERROR | OTA Update fehlgeschlagen |
+| 30 | MQTT | INFO | MQTT-Konfiguration gespeichert |
+| 31 | MQTT | INFO | MQTT verbunden |
+| 33 | MQTT | INFO | Home Assistant Discovery erfolgreich |
+| 34 | MQTT | ERROR | Home Assistant Discovery fehlgeschlagen |
+| 39 | MQTT | ERROR | MQTT: Maximale Verbindungsversuche erreicht |
+| 40 | MQTT | ERROR | MQTT Fehler: Timeout (-4) |
+| 41 | MQTT | ERROR | MQTT Fehler: Verbindung verloren (-3) |
+| 42 | MQTT | ERROR | MQTT Fehler: Verbindung fehlgeschlagen (-2) |
+| 43 | MQTT | ERROR | MQTT Fehler: Getrennt (-1) |
+| 44 | MQTT | ERROR | MQTT Fehler: Protokollfehler (1) |
+| 45 | MQTT | ERROR | MQTT Fehler: Ungültige Client-ID (2) |
+| 46 | MQTT | ERROR | MQTT Fehler: Server nicht verfügbar (3) |
+| 47 | MQTT | ERROR | MQTT Fehler: Authentifizierung fehlgeschlagen (4) |
+| 48 | MQTT | ERROR | MQTT Fehler: Nicht autorisiert (5) |
+| 49 | MQTT | ERROR | MQTT Fehler: Unbekannter Fehler |
+| 50 | Konfiguration | INFO | Standort-Konfiguration gespeichert |
+| 51 | Konfiguration | INFO | Logging-Konfiguration gespeichert |
 
 Empfehlung:
 
