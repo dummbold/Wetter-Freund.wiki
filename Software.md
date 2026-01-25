@@ -165,9 +165,9 @@ Das Weblog sollte immer eingeschaltet sein. Das ist der der erste und wichtigste
 
 <img width="641" height="954" alt="Wetter•Freund-System 19 53 37" src="https://github.com/user-attachments/assets/f1f5c835-438e-443c-9df4-2da54448faab" />
 
-In der Tabelle sieht man zunächst verschiedene Telemetriedaten. Die CPU/RAM/FLASH-Lasten sollten eigentlich als mehrfarbige Balken dargestellt werden. Das hat aber den ESP am Ende überfordert - es war nicht mehr möglich ein Update per OTA einzuspielen. Dies als Hinweis an alle Programmierer die den Code verändern möchten. Mit dem aktuellen Sketch läuft der ESP-02S an seiner Leistungsgrenze!
+In der Tabelle sieht man zunächst verschiedene Telemetriedaten. Der ESP sollte im Normalbetrieb bei 2-4% vor sich hin chillen. Beim anklicken eines Tabs wird dieser geladen und dabei steigt die CPU-Last kurzfristig auf 100%, um dann wieder abzufallen. Das kann man im Monitor schön verfolgen, wenn man nur einen Versuchsaufbau mit angeschlossenem Programmieradapter macht.
 
-Für OTA-Updates gibt es zwei Wege: wenn sich Entwicklungs-Client und Sensor im selben Netzwerk befinden kann man das direkt über die Arduino-Oberfläche machen. Wenn sie in unterschiedlichen Netzwerken sind muss man eine .bin-Datei generieren und diese über die OTA-Schaltfläche hochladen.
+Für OTA-Updates liegen ab dieser Version die -bin Dateien von Updates im Repository unter "version_x/bin/".
 
 Der Link in JASON-API öffnet ein neues Browserfenster (IP/json) mit den distribuierten JSON-Strings
 
@@ -176,7 +176,7 @@ Vorsicht beim RESET! Diese Funktion löscht alle Werte im EEPROM und startet den
 
 ## Weblog 🗒️
 
-<img width="451" height="640" alt="Mittel (4-Log)" src="https://github.com/user-attachments/assets/5467e67c-ea12-4cff-9dcc-04eeec436106" />
+<img width="1869" height="1545" alt="Wetter•Freund-log 2" src="https://github.com/user-attachments/assets/8293eebd-4808-43e8-bd9d-96edfe7cc8de" />
 
 Im Weblog sieht man die letzten 100 Logeinträge. Nur hier sieht man einen Eintrage jede Minute der nachweist ob die MQTT-Daten gesendet wurden. Man sollte das Weblog also immer aktiviert lassen.
 
