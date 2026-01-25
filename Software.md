@@ -71,7 +71,7 @@ Hier kann man zwischen Tag- und Nachtmodus wechseln bzw. das UI an das Verhalten
 
 Die Version 2 benötigt KEIN WLAN! Es reicht aus, den Access-Point anzuwählen und den Browser zu öffnen und man landet automatisch im WebUI des Wettersensors. Falls das nicht funktioniert gibt man 10.10.10.1 ein. 
 
-Um den Sensor in ein WLAN zu integrieren gibt man hier WLAN und Password ein. Der Sensor startet anschließend neu und man muss dann die IP-Adresse aufrufen, die der Router vergeben hat - oder einfacher http://wetter-freund.local.
+Um den Sensor in ein WLAN zu integrieren gibt man hier WLAN und Passwort ein. Der Sensor startet anschließend neu und man muss dann die IP-Adresse aufrufen, die der Router vergeben hat - oder einfacher http://wetter-freund.local.
 
 2. Kachel - MQTT:
 
@@ -103,6 +103,12 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
       - 3 = 🌫️ (Nebelwarnung)
       - 4 = ❄️ (Eiswarnung)
       - default = — (keine Warnung)
+  - Topic: bme280/log<br>
+    Payload: _message_|2025-11-28T22:03:15Z<br>
+    ACHTUNG: Die MQTT Log Meldungen werden zusammen mit den Daten 1x pro Minute gesendet. <br>
+    Es werden immer alle Meldungen seit der letzten Sendung distribuiert. Benötigt man ein <br>
+    schnelleres Messaging muss man im Weblog schauen oder ein Syslog anlegen. Ein separater <br>
+    MQTT-Versand der Log Meldungen wäre zu aufwändig gewesen und hätte den ESP überfordert.
   - Mit dem grünen Button wird die Einstellung gespeichert und bei der nächsten Sendung (1x pro Minute) berücksichtigt.
   - Durch die Aktivierung des Auswahlfeldes für HAOS sendet der Wetter•Freund mit der nächsten Betätigung des grünen MQTT-Buttons die "HAOS-Auto-Discovery". Das ist eine Folge von MQTT-Topics, die HAOS empfängt und darauf hin den Sensor und die Entitäten für alle sechs Wetter•Freund Parameter anlegt. Es werden automatisch alle sechs Parameter als Entitäten angelegt, jedoch werden nur die Inhalte gesendet die in der Tabelle darüber aktiviert wurden. Nicht benötigte Entitäten können in HAOS gelöscht werden - man kann sie aber auch einfach belassen. Wer den MQTT-Broker von HAOS nicht nutzt ignoriert das Feld einfach. Das Feld muss also nur unter folgenden Voraussetzungen aktiviert werden:
     - Der Nutzer hat den MQTT-Broker in HAOS aktiviert
