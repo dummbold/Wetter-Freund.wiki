@@ -73,7 +73,7 @@ Die Version 2 benötigt KEIN WLAN! Es reicht aus, den Access-Point anzuwählen u
 
 Um den Sensor in ein WLAN zu integrieren gibt man hier WLAN und Passwort ein. Der Sensor startet anschließend neu und man muss dann die IP-Adresse aufrufen, die der Router vergeben hat - oder einfacher http://wetter-freund.local.
 
-2. Kachel - MQTT:
+3. Kachel - MQTT:
 
 Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr selektiv. 
 - Neben der Kachelüberschrift sieht man einen Button der anzeigt ob die Verbindung zum Broker aktiv ist.
@@ -105,29 +105,23 @@ Der Wetter•Freund sendet Messwerte per MQTT ins Hausnetz – und zwar sehr sel
       - default = — (keine Warnung)
   - Topic: bme280/log<br>
     Payload: _message_|2025-11-28T22:03:15Z<br>
-    ACHTUNG: Die MQTT Log Meldungen werden zusammen mit den Daten 1x pro Minute gesendet. <br>
-    Es werden immer alle Meldungen seit der letzten Sendung distribuiert. Benötigt man ein <br>
-    schnelleres Messaging muss man im Weblog schauen oder ein Syslog anlegen. Ein separater <br>
-    MQTT-Versand der Log Meldungen wäre zu aufwändig gewesen und hätte den ESP überfordert.
+    ACHTUNG: Die MQTT Log Meldungen werden zusammen mit den Daten 1x pro Minute gesendet. Es werden immer alle Meldungen seit der letzten Sendung distribuiert. Benötigt man ein schnelleres Messaging muss man im Weblog schauen oder ein Syslog anlegen. Ein zweiter und unabhängiger MQTT-Versand der Log Meldungen wäre zu aufwändig gewesen und hätte den ESP überfordert!
   - Mit dem grünen Button wird die Einstellung gespeichert und bei der nächsten Sendung (1x pro Minute) berücksichtigt.
-  - Durch die Aktivierung des Auswahlfeldes für HAOS sendet der Wetter•Freund mit der nächsten Betätigung des grünen MQTT-Buttons die "HAOS-Auto-Discovery". Das ist eine Folge von MQTT-Topics, die HAOS empfängt und darauf hin den Sensor und die Entitäten für alle sechs Wetter•Freund Parameter anlegt. Es werden automatisch alle sechs Parameter als Entitäten angelegt, jedoch werden nur die Inhalte gesendet die in der Tabelle darüber aktiviert wurden. Nicht benötigte Entitäten können in HAOS gelöscht werden - man kann sie aber auch einfach belassen. Wer den MQTT-Broker von HAOS nicht nutzt ignoriert das Feld einfach. Das Feld muss also nur unter folgenden Voraussetzungen aktiviert werden:
+  - Durch die Aktivierung des Auswahlfeldes für HAOS sendet der Wetter•Freund mit der nächsten Betätigung des grünen MQTT-Buttons die "HAOS-Auto-Discovery". Das ist eine Folge von MQTT-Topics, die HAOS empfängt und darauf hin den Sensor und die Entitäten für alle sieben Wetter•Freund Parameter anlegt. Es werden automatisch alle sieben Parameter als Entitäten angelegt, jedoch werden nur die Inhalte gesendet die in der Tabelle darüber aktiviert wurden. Nicht benötigte Entitäten können in HAOS gelöscht werden - man kann sie aber auch einfach belassen. Wer den MQTT-Broker von HAOS nicht nutzt ignoriert das Feld einfach. Das Feld muss also nur unter folgenden Voraussetzungen aktiviert werden:
     - Der Nutzer hat den MQTT-Broker in HAOS aktiviert
     - Der Wetter•Freund wird erstmalig am Broker angemeldet (oder der Broker in HAOS wurde neu aufgesetzt)
 
-3. Kachel - Standort:
+4. Kachel - Standort:
 
-Hier können der Standort und die Höhe über NN eingegeben werden. Das dient nur der Information. Zur Distributon an andere Geräte ist der Standort Teil der .JSON-Ausgabe. In MQTT wurde er nicht übernommen, da sich die Werte nicht ändern.
+Hier können der Standort und die Höhe über NN eingegeben werden. Das dient nur der Information. Zur Distributon an andere Geräte ist der Standort Teil der .JSON-Ausgabe. In MQTT wurde er nicht übernommen, da sich die Werte nicht ändern. Bitte immer sechs Stellen nach dem Komma eingeben resp. die nicht bekannten Stellen mit Nullen auffüllen.
 
-4. Kachel - Logging:
+5. Kachel - Logging:
 
-Es sind drei verschiedene Möglichkeiten für Logs eingebaut:
+Es sind zwei verschiedene Möglichkeiten für Logs eingebaut:
  - Weblog:<br>
-   Die letzten 100 Logeinträge werden im RAM gespeichert und können im Log-Tab angeschaut werden.<br> 
-   Besonderheit: **Nur im Weblog** sieht man den Eintrag "MQTT Daten gesendet" wenn diese Funktion erfolgreich durchgeführt wurde.
+   Die letzten 50 Logeinträge werden im RAM gespeichert und können im Log-Tab eingesehen werden.<br> 
  - Syslog:<br>
    Nutzer eines externen Logging-Servers (z.B. Graylog) können hier IP und Port des Servers eingeben
- - MQTT-Log:<br>
-   Die Logeinträge können auch über MQTT versendet werden
 
 Folgende Lognachrichten werden erzeugt:
 
