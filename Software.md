@@ -16,13 +16,16 @@ Das Bild zeigt einen Adapter von [az-delivery.de](https://www.az-delivery.de/pro
 
 ## Startseite 🌡️
 
-<img width="640" height="332" alt="Mittel (1-Daten)" src="https://github.com/user-attachments/assets/fc07e699-2c9f-4a28-9212-3c7fceb5b1b4" />
+<img width="1873" height="1724" alt="Wetter•Freund-Daten 2" src="https://github.com/user-attachments/assets/65f50e15-74c2-491f-8a72-a86086a42b0f" />
 
 Die Startseite zeigt die gemessenen und berechneten Werte an:
 
 - **Temperatur** (gemessen)
 - **Luftfeuchtigkeit** (gemessen)
 - **Luftdruck** (gemessen)
+- **Luftdruckdurchschnitt** der aktuellen Stunde
+- **Luftdruckdurchschnitt** der letzten Stunde
+- **Luftdruckdurchschnitt** der vorletzten Stunde
 - Die **Barometeranzeige** wird gemäß metereologischer Regeln berechnet. Dazu wird der Luftdruck der aktuellen Stunde rollierend gemittelt (arithmetisches Mittel). Das ist der aktuelle Stundenwert. Ausserdem werden die letzten Stundendurchschnitte der letzten beiden vorherigen Stunden gespeichert. Für die farbigen Punkte werden der Mittelwert der aktuellen Stunde und der Mittelwert der Stunde -2 verglichen nach folgendem Schema:
   - Sehr stark steigend (+3): Druck steigt um >2,0 hPa → Hochdruckgebiet kommt
   - Stark steigend (+2): Druck steigt um 1,0-2,0 hPa → deutliche Wetterbesserung
@@ -56,7 +59,7 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 
 ## Einstellungen ⚙️
 
-<img width="487" height="640" alt="Mittel (2  Einstellungen)" src="https://github.com/user-attachments/assets/f8ff5b08-1a10-485d-b2b7-36b0ab4479d5" />
+<img width="1866" height="4228" alt="Wetter•Freund-Einstellungen 2" src="https://github.com/user-attachments/assets/61e906a1-4ea6-4a52-a1f0-e144978cfe6b" />
 
 1. Kachel - WLAN:
 
