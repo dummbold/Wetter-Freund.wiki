@@ -16,7 +16,7 @@ Das Bild zeigt einen Adapter von [az-delivery.de](https://www.az-delivery.de/pro
 
 ## Startseite 🌡️
 
-<img width="1873" height="1724" alt="Wetter•Freund-Daten 2" src="https://github.com/user-attachments/assets/65f50e15-74c2-491f-8a72-a86086a42b0f" />
+<img width="640" height="589" alt="Mittel (Wetter•Freund-Daten 2)" src="https://github.com/user-attachments/assets/4c6394db-e1fc-432f-86cc-3c71101bfdeb" />
 
 Die Startseite zeigt die gemessenen und berechneten Werte an:
 
