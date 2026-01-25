@@ -159,11 +159,11 @@ Folgende Lognachrichten werden erzeugt:
 
 Empfehlung:
 
-Das Weblog sollte immer eingeschaltet sein, dann sieht man im Log-Tab ob die MQTT-Topics sauber gesendet wurden. Das ist der der erste und wichtigste Hinweis auf ein Problem.
+Das Weblog sollte immer eingeschaltet sein. Das ist der der erste und wichtigste Hinweis auf ein Problem. Einige Meldungen werde NICHT im Weblog angezeigt - z.B.: EEPROM gelöscht. Das hat funktionale Gründe: nach dem Löschen des EEPROMS startet der ESP neu - damit sind alle Daten weg. Also auch die Information dass das EEPROM gelöscht wurde. Diese Meldungen sind aber für Nutzer von Syslog interessant.
 
 ## Systeminformationen 📊
 
-<img width="640" height="533" alt="Mittel (3  System)" src="https://github.com/user-attachments/assets/bb89ff7c-92c7-4d9f-bf9f-ca02a4ff6ecd" />
+<img width="430" height="640" alt="Mittel (Wetter•Freund-System 2)" src="https://github.com/user-attachments/assets/8bb5db10-3a04-47ab-b021-ec1d41daadd4" />
 
 In der Tabelle sieht man zunächst verschiedene Telemetriedaten. Die CPU/RAM/FLASH-Lasten sollten eigentlich als mehrfarbige Balken dargestellt werden. Das hat aber den ESP am Ende überfordert - es war nicht mehr möglich ein Update per OTA einzuspielen. Dies als Hinweis an alle Programmierer die den Code verändern möchten. Mit dem aktuellen Sketch läuft der ESP-02S an seiner Leistungsgrenze!
 
