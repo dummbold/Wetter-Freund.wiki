@@ -176,13 +176,15 @@ Vorsicht beim RESET! Diese Funktion löscht alle Werte im EEPROM und startet den
 
 ## Weblog 🗒️
 
-<img width="1869" height="1545" alt="Wetter•Freund-log 2" src="https://github.com/user-attachments/assets/8293eebd-4808-43e8-bd9d-96edfe7cc8de" />
+<img width="623" height="515" alt="Wetter•Freund-log 2" src="https://github.com/user-attachments/assets/8293eebd-4808-43e8-bd9d-96edfe7cc8de" />
 
-Im Weblog sieht man die letzten 100 Logeinträge. Nur hier sieht man einen Eintrage jede Minute der nachweist ob die MQTT-Daten gesendet wurden. Man sollte das Weblog also immer aktiviert lassen.
+Im Weblog sieht man die letzten 50 Logeinträge. Die Anzeige wird bei jedem Aufruf des Tabs aktualisiert oder man kann sie mit dem Button aktualisieren. Der Versuch einer automatischen Aktualisierung hat den ESP überfordert. Man sollte das Weblog immer aktiviert lassen um einen schnellen Einblick zu bekommen was aktuell passiert!
 
 # Responsivität
 
-Das WebUI ist 100% responsiv und optimiert für die Anzeige auf einem Smartphone. Aus diesem Grund wurden Icons als Tab-Kennzeichnung gewählt. Ausgeschriebene Begriffe (Daten, Einstellungen, System, Log) waren zu lang für die Tab-Leiste auf dem Smartphone-Screen. Wenn man die Website auf den Smartphone-Desktop legt (bei Android und iOS möglich) wird sie wie eine App behandelt. Man sieht die Seite jetzt ohne Browserelemente. Eine App ist also nicht nötig – man kann sich ganz schnell aus der Website seine eigene App bauen. Und wer von Unterwegs auf den Sensor schauen möchte sollte sich eine VPN-Verbindung auf dem Router einrichten. Damit kann er problemlos und sicher auf sein Hausnetz zugreifen. Wie ich immer sage:
+Das WebUI ist 100% responsiv und optimiert für die Anzeige auf einem Smartphone.
+
+Wenn man die Website auf den Smartphone-Desktop legt (bei Android und iOS möglich) wird sie wie eine App behandelt. Man sieht die Seite jetzt ohne Browserelemente. Eine App ist also nicht nötig – man kann sich ganz schnell aus der Website seine eigene App bauen. Und wer von Unterwegs auf den Sensor schauen möchte sollte sich eine VPN-Verbindung auf dem Router einrichten. Damit kann er problemlos und sicher auf sein Hausnetz zugreifen. Wie ich immer sage:
 
 "Apps und Clouddienste werden grundsätzlich überbewertet. Das benötigen nur die Anbieter der Apps und Dienste, weil sie unsere Daten sammeln wollen. Der Nutzer braucht es nicht."
 
