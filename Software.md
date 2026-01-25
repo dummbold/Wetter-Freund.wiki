@@ -59,11 +59,17 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 
 ## Einstellungen
 
-<img width="282" height="640" alt="Mittel (Wetter•Freund-Einstellungen 2)" src="https://github.com/user-attachments/assets/a3037990-80b8-4ad9-bddb-9bcd343adcb1" />
+<img width="564" height="1280" alt="Mittel (Wetter•Freund-Einstellungen 2)" src="https://github.com/user-attachments/assets/a3037990-80b8-4ad9-bddb-9bcd343adcb1" />
 
-1. Kachel - WLAN:
+1. Kachel - Darstellung
 
-Hier kann man den Namen und das Passwort des WLANs eingeben. Das könnte nötig sein wenn sich das WLAN oder das Passwort ändert. Man muss dann nicht über den AP-Modus gehen sondern kann das hier direkt machen.
+Hier kann man zwischen Tag- und Nachtmodus wechseln bzw. das UI an das Verhalten des Systems anpassen
+
+2. Kachel - WLAN:
+
+Die Version 2 benötigt KEIN WLAN! Es reicht aus, den Access-Point anzuwählen und den Browser zu öffnen und man landet automatisch im WebUI des Wettersensors. Falls das nicht funktioniert gibt man 10.10.10.1 ein. 
+
+Um den Sensor in ein WLAN zu integrieren gibt man hier WLAN und Password ein. Der Sensor startet anschließend neu und man muss dann die IP-Adresse aufrufen, die der Router vergeben hat - oder einfacher http://wetter-freund.local.
 
 2. Kachel - MQTT:
 
