@@ -61,7 +61,7 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 
 ## Einstellungen
 
-<img width="595" height="1280" alt="Groß (Wetter•Freund-Einstellungen)" src="https://github.com/user-attachments/assets/027c9027-018a-45ce-a4e3-0576928879f5" />
+<img width="622" height="1409" alt="Wetter•Freund-Einstellungen 2" src="https://github.com/user-attachments/assets/e91b813f-340e-49e8-964a-cd14d5c63360" />
 
 1. Kachel - Darstellung
 
@@ -161,7 +161,7 @@ Empfehlung:
 
 Das Weblog sollte immer eingeschaltet sein. Das ist der der erste und wichtigste Hinweis auf ein Problem. Einige Meldungen werde NICHT im Weblog angezeigt - z.B.: EEPROM gelöscht. Das hat funktionale Gründe: nach dem Löschen des EEPROMS startet der ESP neu - damit sind alle Daten weg. Also auch die Information dass das EEPROM gelöscht wurde. Diese Meldungen sind aber für Nutzer von Syslog interessant.
 
-## Systeminformationen 📊
+## Systeminformationen
 
 <img width="641" height="954" alt="Wetter•Freund-System 19 53 37" src="https://github.com/user-attachments/assets/f1f5c835-438e-443c-9df4-2da54448faab" />
 
@@ -174,7 +174,7 @@ Der Link in JASON-API öffnet ein neues Browserfenster (IP/json) mit den distrib
 Vorsicht beim RESET! Diese Funktion löscht alle Werte im EEPROM und startet den ESP komplett neu im AP-Modus. Es ist quasi ein kompletter Neuanfang!
 
 
-## Weblog 🗒️
+## Weblog
 
 <img width="623" height="515" alt="Wetter•Freund-log 2" src="https://github.com/user-attachments/assets/8293eebd-4808-43e8-bd9d-96edfe7cc8de" />
 
