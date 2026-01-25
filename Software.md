@@ -61,6 +61,9 @@ Die Startseite zeigt die gemessenen und berechneten Werte an:
 
 <img width="564" height="1280" alt="Mittel (Wetter•Freund-Einstellungen 2)" src="https://github.com/user-attachments/assets/a3037990-80b8-4ad9-bddb-9bcd343adcb1" />
 
+<img width="595" height="1280" alt="Groß (Wetter•Freund-Einstellungen)" src="https://github.com/user-attachments/assets/027c9027-018a-45ce-a4e3-0576928879f5" />
+
+
 1. Kachel - Darstellung
 
 Hier kann man zwischen Tag- und Nachtmodus wechseln bzw. das UI an das Verhalten des Systems anpassen
