@@ -163,7 +163,7 @@ Das Weblog sollte immer eingeschaltet sein. Das ist der der erste und wichtigste
 
 ## Systeminformationen 📊
 
-<img width="1923" height="2862" alt="Wetter•Freund-System 19 53 37" src="https://github.com/user-attachments/assets/f1f5c835-438e-443c-9df4-2da54448faab" />
+<img width="641" height="954" alt="Wetter•Freund-System 19 53 37" src="https://github.com/user-attachments/assets/f1f5c835-438e-443c-9df4-2da54448faab" />
 
 In der Tabelle sieht man zunächst verschiedene Telemetriedaten. Die CPU/RAM/FLASH-Lasten sollten eigentlich als mehrfarbige Balken dargestellt werden. Das hat aber den ESP am Ende überfordert - es war nicht mehr möglich ein Update per OTA einzuspielen. Dies als Hinweis an alle Programmierer die den Code verändern möchten. Mit dem aktuellen Sketch läuft der ESP-02S an seiner Leistungsgrenze!
 
