@@ -2,7 +2,6 @@
 
 <p align="center"><h1>🇪🇺 Welcome to the **Wetter•Freund** Wiki.</h1></p>
 
-***
 # Babylon
 
 🇺🇸🇬🇧🇫🇷🇪🇸🇮🇹🇪🇺🇺🇦🇦🇺🇫🇮🇨🇿🇧🇷🇨🇦🇰🇿🇨🇴🇲🇶🇳🇬🇸🇨🇪🇭🇺🇾🇺🇬🏳️🏴‍☠️
