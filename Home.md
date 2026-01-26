@@ -8,7 +8,7 @@
 >
 >_International users:_
 >
->_This text is intentionally written in german language. Please use your browsers translation feature to read it in your language. A translation from german into other languages mainly generates better results then a translation from any language (especially english) into german, due to specific linguistic characteristics of the german language. Thanks for your compliance._
+>_This text is intentionally written in german language. Please use your browsers translation feature to read it in your language. A translation from german into other languages mainly generates better results then a translation from any language (especially english) into other languages (eg. german), due to specific linguistic characteristics of the german language. Thanks for your compliance._
 >
 
 ***
