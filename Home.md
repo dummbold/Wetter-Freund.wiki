@@ -10,7 +10,7 @@
 >
 >_This text is intentionally written in german language. Please use your browsers translation feature to read it in your language. A translation from german into other languages mainly generates better results then a translation from any language (especially english) into other languages (eg. german), due to specific linguistic characteristics of the german language._ 
 >
->Thanks for your compliance. And please leave a feedback in the issues._
+>_Thanks for your compliance. And please leave a feedback in the issues._
 >
 
 ***
