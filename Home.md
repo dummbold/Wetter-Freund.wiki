@@ -29,7 +29,9 @@ Ausserdem soll jedes Gerät von den Messwerten abgeleitete oder berechnete Werte
 
 Da ich viele verschiedene Geräte baue beschäftige ich mich eine gewissen Zeit mit jedem Gerät. Wenn es fertig ist vergesse ich natürlich die Details wieder. Deshalb muss die Oberfläche so gestaltet sein, dass ich sie auch in 10 Jahren noch verstehe, wenn ich mich mit etwas völlig anderem beschäftige – und irgendwann (hoffentlich später als früher) muss jemand den ganzen Kram übernehmen und damit klarkommen! Diese Nachhaltigkeit vor dem Hintergrund meiner eigenen Endlichkeit ist mir sehr wichtig.
 
-Hinsichtlich des Anschlusses an die Smarthome-Zentrale konzentriere ich mich auf MQTT und JSON. In einem verteilten Netzwerk mit mehreren Servern - das ich gerade aufbaue - halte ich beides für sinnvoll. MQTT läuft bei mit über einen dezidierten MQTT-Broker (Raspberry Pi Zero 2). Dieser Weg bietet sich an wenn Informationen überall im Netzwerk zeitkritisch zur Verfügung stehen müssen (z.B. wird die Aussentemperatur von mehreren Geräten genutzt). Aber hier ist ein weiteres Gerät involviert mit entsprechender Ausfallwahrscheinlichkeit. Deshalb stellt das Endgerät den Kontakt mit "seinem" Server über JSON her. Also:
+Hinsichtlich des Anschlusses an die Smarthome-Zentrale konzentriere ich mich auf MQTT und JSON. In einem verteilten Netzwerk mit mehreren Servern - das ich gerade aufbaue - halte ich beides für sinnvoll: 
+
+MQTT läuft bei mir über einen dezidierten MQTT-Broker (Raspberry Pi Zero 2). Dieser Weg bietet sich an wenn Informationen überall im Netzwerk zeitkritisch zur Verfügung stehen müssen (z.B. wird die Aussentemperatur von mehreren Geräten genutzt). Aber hier ist ein weiteres Gerät involviert mit entsprechender Ausfallwahrscheinlichkeit. Deshalb stellt das Endgerät den Kontakt mit "seinem" Server über JSON her. Also:
 
 - Direktverbindung zum Server über JSON
 - Distribution netzweit über MQTT
